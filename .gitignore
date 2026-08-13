@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+.DS_Store
+.claude/
+
+# Virtualenvs are built by setup/, not checked in.
+.venv*/
+
+# Adapters are ~160 MB each; rerun run_pipeline.sh to regenerate.
+weights/
+
+# Derived from PubMedQA by prepare_data.py; not redistributed here.
+data/
+
+# Human labelling is still in progress and nothing is trained on it yet.
+annotation/

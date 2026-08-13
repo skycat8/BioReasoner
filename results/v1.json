@@ -1,0 +1,3017 @@
+{
+  "summary": {
+    "model": "Qwen/Qwen2.5-7B-Instruct",
+    "lora": "weights/qwen7b-lora",
+    "n": 500,
+    "accuracy": 0.74,
+    "macro_f1": 0.5197,
+    "invalid_rate": 0.0,
+    "per_class_f1": {
+      "yes": 0.8131,
+      "no": 0.7459,
+      "maybe": 0.0
+    }
+  },
+  "predictions": [
+    {
+      "pubid": "21645374",
+      "gold": "yes",
+      "pred": "yes",
+      "generation": "### Reasoning\nThe results suggest that mitochondrial dynamics change during PCD. Mitochondria may play a role in the progression of PCD in the lace plant. The results also suggest that CsA may act by inhibiting PTP formation.\n\n### Final answer\nyes"
+    },
+    {
+      "pubid": "16418930",
+      "gold": "no",
+      "pred": "no",
+      "generation": "### Reasoning\nThe results show that the Snellen E and the Landolt C are equally suitable for the assessment of visual acuity in the lower visual acuity range. The Landolt C is the preferred optotype for clinical use because of its higher sensitivity.\n\n### Final answer\nno"
+    },
+    {
+      "pubid": "9488747",
+      "gold": "yes",
+      "pred": "yes",
+      "generation": "### Reasoning\nThe diagnosis of aquagenic urticaria was established in infants. This pediatric form of water-induced urticaria may explain apparent life-threatening events in infants.\n\n### Final answer\nyes"
+    },
+    {
+      "pubid": "17208539",
+      "gold": "no",
+      "pred": "yes",
+      "generation": "### Reasoning\nThe long-term outcome of TERPT is comparable to that of ABD pull-through. However, the continence score was significantly better in the ABD group, and the stool pattern score was better in the TERPT group. This may be explained by the difference in age between the 2 groups. Further follow-up is required to confirm our findings.\n\n### Final answer\nyes"
+    },
+    {
+      "pubid": "26037986",
+      "gold": "maybe",
+      "pred": "yes",
+      "generation": "### Reasoning\n30-day and 1-year mortality rates following emergency laparotomy are high. There is a significant increase in mortality in the elderly. This is an area that requires further study to establish best practice and target areas for improvement.\n\n### Final answer\nyes"
+    },
+    {
+      "pubid": "26852225",
+      "gold": "no",
+      "pred": "yes",
+      "generation": "### Reasoning\nThe prevalence of self-reported problems with sleep and energy was high. The associations of socio-demographic and life-style factors with sleep and energy related problems were different before and after correction for reporting heterogeneity. The need for adjustment for reporting heterogeneity in the management of sleep and energy related problems in Japan should be considered.\n\n### Final answer\nyes"
+    },
+    {
+      "pubid": "18239988",
+      "gold": "yes",
+      "pred": "yes",
+      "generation": "### Reasoning\nThe MCV is a useful marker for distinguishing NASH from ASH. It is also a useful predictor of high-grade fibrosis in both groups.\n\n### Final answer\nyes"
+    },
+    {
+      "pubid": "26578404",
+      "gold": "yes",
+      "pred": "yes",
+      "generation": "### Reasoning\nIn this pilot study, opioid PCT was shown to be an effective, safe, and feasible method to control breathlessness in patients with advanced disease. Further studies are needed to investigate the cost-effectiveness of this method.\n\n### Final answer\nyes"
+    },
+    {
+      "pubid": "22694248",
+      "gold": "yes",
+      "pred": "yes",
+      "generation": "### Reasoning\nRetroperitoneoscopy is a feasible approach for nephrectomy. A porcine model was developed to teach and establish an experimental learning curve.\n\n### Final answer\nyes"
+    },
+    {
+      "pubid": "19394934",
+      "gold": "yes",
+      "pred": "no",
+      "generation": "### Reasoning\nThe current readiness guidelines based on the number of arriving casualties are not adequate for planning purposes. A more accurate prediction of the surge capacity and injury severity distribution is required.\n\n### Final answer\nno"
+    },
+    {
+      "pubid": "11481599",
+      "gold": "yes",
+      "pred": "yes",
+      "generation": "### Reasoning\nIn children with malignancy who develop ARDS, early respiratory variables may predict outcome. However, the most significant predictor of outcome is the initial severity of illness.\n\n### Final answer\nyes"
+    },
+    {
+      "pubid": "23806388",
+      "gold": "yes",
+      "pred": "yes",
+      "generation": "### Reasoning\nPostoperative nomograms can predict more clinically relevant endpoints such as PCSM. However, they may not be as accurate in predicting BCR as they are in predicting aggressive BCR.\n\n### Final answer\nyes"
+    },
+    {
+      "pubid": "10966943",
+      "gold": "no",
+      "pred": "no",
+      "generation": "### Reasoning\nThe data suggest that visual loss due to amblyopia may be reversible in some cases, even in later life. The mechanism of this improvement is unclear but may be related to plastic changes in the visual system.\n\n### Final answer\nno"
+    },
+    {
+      "pubid": "23690198",
+      "gold": "yes",
+      "pred": "yes",
+      "generation": "### Reasoning\nThe implementation of epidural analgesia for labor in our Department has reached the first 3 standards. The fourth standard was not reached because of a high incidence of instrumental vaginal delivery and cesarean section. A further audit will be performed to evaluate the impact of epidural analgesia on mode of delivery.\n\n### Final answer\nyes"
+    },
+    {
+      "pubid": "17940352",
+      "gold": "maybe",
+      "pred": "yes",
+      "generation": "### Reasoning\nHER2 immunoreactivity is a significant prognostic indicator for advanced urothelial carcinoma patients receiving either adjuvant M-VEC or watchful waiting. However, HER2 immunoreactivity is not an independent prognostic factor for patients receiving adjuvant M-VEC.\n\n### Final answer\nyes"
+    },
+    {
+      "pubid": "20537205",
+      "gold": "yes",
+      "pred": "yes",
+      "generation": "### Reasoning\nHalofantrine is ototoxic. The ototoxicity of halofantrine is dose-dependent.\n\n### Final answer\nyes"
+    },
+    {
+      "pubid": "28707539",
+      "gold": "yes",
+      "pred": "yes",
+      "generation": "### Reasoning\nVAT area measurement at a single level can reflect changes in VAT volume and body weight. A slice 3 cm above the lower margin of L3 is recommended for VAT area measurement.\n\n### Final answer\nyes"
+    },
+    {
+      "pubid": "7482275",
+      "gold": "no",
+      "pred": "no",
+      "generation": "### Reasoning\nThe results of this study do not support the routine use of HBO in the treatment of NF. However, the study's limitations, including its retrospective design and the small number of patients, preclude definitive conclusions. A prospective, controlled trial is required to settle the issue.\n\n### Final answer\nno"
+    },
+    {
+      "pubid": "8847047",
+      "gold": "no",
+      "pred": "no",
+      "generation": "### Reasoning\nThe prognosis of patients with w-d HCCs is not different from that of patients with l-d HCCs. Therefore, the term \"clinically early cancer\" is not applicable to w-d HCCs.\n\n### Final answer\nno"
+    },
+    {
+      "pubid": "20084845",
+      "gold": "yes",
+      "pred": "yes",
+      "generation": "### Reasoning\nThe results obtained in this study suggest that real-time PCR is a promising technique for pollen identification and quantification. Further investigations will be needed to extend the method to other plant taxa and to assess its applicability in a real monitoring setting.\n\n### Final answer\nyes"
+    },
+    {
+      "pubid": "14599616",
+      "gold": "maybe",
+      "pred": "yes",
+      "generation": "### Reasoning\nA 5% increase in circumference at any site may be a practical and sensitive method for detecting lymphedema.\n\n### Final answer\nyes"
+    },
+    {
+      "pubid": "22537902",
+      "gold": "no",
+      "pred": "yes",
+      "generation": "### Reasoning\nGlobal management of CRC and SLM is feasible and safe, with a trend towards improved survival compared to a combined or delayed strategy with separate management.\n\n### Final answer\nyes"
+    },
+    {
+      "pubid": "20571467",
+      "gold": "yes",
+      "pred": "yes",
+      "generation": "### Reasoning\nThe results obtained suggest that kidneys from elderly donors can be implanted in young recipients without a negative impact on graft or patient survival. However, a higher creatininaemia at 10 years was observed in the study group.\n\n### Final answer\nyes"
+    },
+    {
+      "pubid": "26606599",
+      "gold": "maybe",
+      "pred": "yes",
+      "generation": "### Reasoning\nIn this single-institution retrospective review, we found that a longer ICU LOS, non-ICU LOS>10 days, and the use of XRT HO prophylaxis were significantly associated with the development of HO. Prospective studies are needed to further elucidate the relationship between injury severity and HO development.\n\n### Final answer\nyes"
+    },
+    {
+      "pubid": "25481573",
+      "gold": "yes",
+      "pred": "yes",
+      "generation": "### Reasoning\nThe results suggest that the font of the PIS may be an important factor to consider when designing PISs. Future research should investigate whether the font of the PIS influences pregnant women's and midwives' decisions to participate in an intervention.\n\n### Final answer\nyes"
+    },
+    {
+      "pubid": "25277731",
+      "gold": "maybe",
+      "pred": "yes",
+      "generation": "### Reasoning\nSternal fractures in children are very rare. The diagnosis is often missed radiologically and sonographically. A high index of suspicion is required in cases of blunt chest trauma in children with pain in the sternal region.\n\n### Final answer\nyes"
+    },
+    {
+      "pubid": "25475395",
+      "gold": "yes",
+      "pred": "maybe",
+      "generation": "### Reasoning\nIn this study, we found no correlation between ADT-G and sexual desire. The correlation between sexual desire and androgens seems to depend on age. In younger women, androstenedione seems to be the most important androgen, whereas in postmenopausal women, FT is the most important androgen.\n\n### Final answer\nmaybe"
+    },
+    {
+      "pubid": "23177368",
+      "gold": "no",
+      "pred": "no",
+      "generation": "### Reasoning\nIBR does not appear to compromise the delivery of adjuvant chemotherapy. The benefits of IBR to patients should be considered in the context of individual patient factors.\n\n### Final answer\nno"
+    },
+    {
+      "pubid": "27643961",
+      "gold": "no",
+      "pred": "yes",
+      "generation": "### Reasoning\nComorbid MD/AUD in adolescence is associated with poorer subsequent MD outcomes than MD-only. However, this association may be explained by confounding by childhood factors.\n\n### Final answer\nyes"
+    },
+    {
+      "pubid": "23539689",
+      "gold": "yes",
+      "pred": "yes",
+      "generation": "### Reasoning\nDespite FDA warnings, the use of cough and cold medicines in young children remains common. Many caregivers are unable to correctly administer the medications they intend to use.\n\n### Final answer\nyes"
+    },
+    {
+      "pubid": "22453060",
+      "gold": "yes",
+      "pred": "yes",
+      "generation": "### Reasoning\nLaypersons are able to insert the Laryngeal Mask Supreme\u00ae in a manikin and provide adequate ventilation after a brief instruction using a 4 diagram manual.\n\n### Final answer\nyes"
+    },
+    {
+      "pubid": "22227642",
+      "gold": "no",
+      "pred": "no",
+      "generation": "### Reasoning\nThe SLBM method is not accurate enough for measuring mesopic pupil size. However, it can be used as a simple and fast screening tool to detect pupils larger than 6\u00a0mm.\n\n### Final answer\nno"
+    },
+    {
+      "pubid": "12380309",
+      "gold": "no",
+      "pred": "yes",
+      "generation": "### Reasoning\nPrepuce development is a slow process that takes many years to be completed. Preputial forced dilation should be avoided, since it is not a safe procedure and it may cause more damage than good. Circumcision should be performed in childhood whenever is necessary, since it is a safe and easy procedure in this age group.\n\n### Final answer\nyes"
+    },
+    {
+      "pubid": "22188074",
+      "gold": "yes",
+      "pred": "yes",
+      "generation": "### Reasoning\nIADL disability is a useful predictor of dementia at 1- and 2-year follow-up. The use of IADL disability in clinical practice could help to identify individuals at higher risk of dementia.\n\n### Final answer\nyes"
+    },
+    {
+      "pubid": "27989969",
+      "gold": "no",
+      "pred": "no",
+      "generation": "### Reasoning\nThe use of a neuroendoscope during VPS procedures does not seem to increase the incidence of shunt infections.\n\n### Final answer\nno"
+    },
+    {
+      "pubid": "18235194",
+      "gold": "maybe",
+      "pred": "yes",
+      "generation": "### Reasoning\nA specialized training of phonological awareness is indicated in every preschool child. However, children with a history of hearing loss, actual hearing loss or pathologic middle ear findings profited most from the specialized training program compared to the control in their reading abilities.\n\n### Final answer\nyes"
+    },
+    {
+      "pubid": "15597845",
+      "gold": "yes",
+      "pred": "yes",
+      "generation": "### Reasoning\nThe results of this study suggest that 2ME in combination with epirubicine and carboplatin may be able to reduce the dosages of these chemotherapeutic substances in the treatment of ovarian cancer.\n\n### Final answer\nyes"
+    },
+    {
+      "pubid": "24996865",
+      "gold": "yes",
+      "pred": "yes",
+      "generation": "### Reasoning\nThe distance from the fibular head to the JL is identical in both knees. Therefore, the contralateral knee may be used as a template for assessing the JL of the ipsilateral knee.\n\n### Final answer\nyes"
+    },
+    {
+      "pubid": "23361217",
+      "gold": "yes",
+      "pred": "yes",
+      "generation": "### Reasoning\nThe type of tibial component has a significant effect on postoperative alignment. The mechanical alignment was significantly closer to neutral in the metal-backed onlay group compared to the all-polyethylene inlay group. This may have implications for the longevity of UKR.\n\n### Final answer\nyes"
+    },
+    {
+      "pubid": "20337202",
+      "gold": "maybe",
+      "pred": "yes",
+      "generation": "### Reasoning\nMost women who received AC delivered within 1 week. Only 17.9% remained pregnant 1 week after AC. Women at risk for early delivery after AC include those with premature preterm rupture of membranes, twins, or gestational age<28 weeks. These women may be candidates for rescue AC.\n\n### Final answer\nyes"
+    },
+    {
+      "pubid": "26215326",
+      "gold": "yes",
+      "pred": "yes",
+      "generation": "### Reasoning\nWomen with a history of ACD are at highest risk for recurrent PTB and sonographic short cervical length compared with women with a history of PTL or PPROM.\n\n### Final answer\nyes"
+    },
+    {
+      "pubid": "29112560",
+      "gold": "yes",
+      "pred": "yes",
+      "generation": "### Reasoning\nPatients treated at low-volume centers had a higher risk of receiving suboptimal care and higher risk of death. Although patients who traveled long distances to high-volume centers may have endured a greater burden, they may have received higher-quality care.\n\n### Final answer\nyes"
+    },
+    {
+      "pubid": "26708803",
+      "gold": "maybe",
+      "pred": "yes",
+      "generation": "### Reasoning\nOur study suggests that it is safe and effective to manage a synchronous contralateral hydrocele through a scrotal approach at the time of contralateral scrotal fixation in patients presenting with neonatal testicular torsion.\n\n### Final answer\nyes"
+    },
+    {
+      "pubid": "11570976",
+      "gold": "maybe",
+      "pred": "yes",
+      "generation": "### Reasoning\nThis case illustrates the importance of recognizing the clinical manifestations of severe sulfasalazine toxicity and the need for prompt withdrawal of the drug and institution of appropriate therapy.\n\n### Final answer\nyes"
+    },
+    {
+      "pubid": "27592038",
+      "gold": "yes",
+      "pred": "yes",
+      "generation": "### Reasoning\nCervical physical therapy seems to be effective in reducing tinnitus complaints in patients with CST. However, the effect on tinnitus complaints seems to be limited and not lasting.\n\n### Final answer\nyes"
+    },
+    {
+      "pubid": "27044366",
+      "gold": "maybe",
+      "pred": "no",
+      "generation": "### Reasoning\nPaucigranulocytic asthma is not a non-inflammatory asthma phenotype. All asthma phenotypes have increased sputum eosinophils, blood leukocytes and systemic inflammatory markers. The inflammatory response in asthma is more complex than previously thought, and sputum eosinophils and blood eosinophils may be more important than absolute sputum neutrophils in asthma phenotyping.\n\n### Final answer\nno"
+    },
+    {
+      "pubid": "23076787",
+      "gold": "no",
+      "pred": "yes",
+      "generation": "### Reasoning\nThe Chinese STMA has the authority to control cigarette prices and can use this authority to offset the impact of increases in cigarette taxes on the retail price of cigarettes. This case study suggests that, in countries where the tobacco industry has significant influence over cigarette prices, increases in cigarette taxes may not result in higher retail prices.\n\n### Final answer\nyes"
+    },
+    {
+      "pubid": "9199905",
+      "gold": "yes",
+      "pred": "yes",
+      "generation": "### Reasoning\nVLEM is a true endoscopic manifestation of esophagitis in children. It is highly specific for eosinophilic esophagitis, and is a useful adjunct to diagnosis.\n\n### Final answer\nyes"
+    },
+    {
+      "pubid": "22534881",
+      "gold": "no",
+      "pred": "maybe",
+      "generation": "### Reasoning\nThe radiographic transition zone is a useful and easy to apply method to determine the length of aganglionosis in the rectosigmoid form. In the other forms, the radiological examination is of limited value and should be completed by a barium enema or rectal biopsy.\n\n### Final answer\nmaybe"
+    },
+    {
+      "pubid": "27456836",
+      "gold": "yes",
+      "pred": "yes",
+      "generation": "### Reasoning\nECL assays improve prediction of time to type 1 diabetes in TrialNet subjects.\n\n### Final answer\nyes"
+    },
+    {
+      "pubid": "27287237",
+      "gold": "yes",
+      "pred": "yes",
+      "generation": "### Reasoning\nInfectious disease experts' assessments of antimicrobial appropriateness are moderately valid and reliable. They can be used as a reference standard, but their use in antimicrobial stewardship programmes should be complemented by other approaches.\n\n### Final answer\nyes"
+    },
+    {
+      "pubid": "14697414",
+      "gold": "yes",
+      "pred": "no",
+      "generation": "### Reasoning\nThe data suggest that patients with<or =5 bone metastases have a more favorable outcome relative to patients with>5 bone metastases. However, the survival rate and the interval from the date of diagnosis of bone metastasis to the time of death for patients in both groups were not significantly different, statistically. Therefore, the concept of oligometastatic prostate cancer may not be applicable to this patient population.\n\n### Final answer\nno"
+    },
+    {
+      "pubid": "21823940",
+      "gold": "no",
+      "pred": "no",
+      "generation": "### Reasoning\nThe MTO records and self-reports of collisions and convictions were only moderately correlated. Clinicians and rehabilitation professionals should therefore consider using both sources of data to assess stroke survivors' driving safety.\n\n### Final answer\nno"
+    },
+    {
+      "pubid": "27217036",
+      "gold": "yes",
+      "pred": "yes",
+      "generation": "### Reasoning\nKIT exon 11 mutation analysis is a useful predictor of response to NA IM in LA or LR GIST. Prospective studies are required to determine the optimal duration of NA IM in KIT exon 11 mutant GIST.\n\n### Final answer\nyes"
+    },
+    {
+      "pubid": "18565233",
+      "gold": "yes",
+      "pred": "yes",
+      "generation": "### Reasoning\nOur results suggest that bezafibrate may have a preventive effect on colon cancer development. However, the number of colon cancer cases was small and the confidence interval was wide. Therefore, a larger study is needed to confirm our findings.\n\n### Final answer\nyes"
+    },
+    {
+      "pubid": "19694846",
+      "gold": "maybe",
+      "pred": "no",
+      "generation": "### Reasoning\nThe results suggest that transformational leadership has a positive influence on employees' sleep quality, but the relationship is not mediated by self-efficacy. The results also suggest that the relationship between transformational leadership and sleep quality may be time dependent.\n\n### Final answer\nno"
+    },
+    {
+      "pubid": "22042121",
+      "gold": "no",
+      "pred": "no",
+      "generation": "### Reasoning\nThe rabbit is a good animal model for training in surgery. The preoperative fasting is not necessary, since all the animals, even with prolonged fasting, presented gastric content at the end of the surgical procedure.\n\n### Final answer\nno"
+    },
+    {
+      "pubid": "18322741",
+      "gold": "yes",
+      "pred": "yes",
+      "generation": "### Reasoning\nLaparoscopic surgery is associated with a lower risk of postoperative atrial fibrillation after foregut surgery.\n\n### Final answer\nyes"
+    },
+    {
+      "pubid": "19106867",
+      "gold": "yes",
+      "pred": "yes",
+      "generation": "### Reasoning\nThe main gate syndrome is a new format in mass casualty victim \"surge\" management. It requires a second surgical triage, systematic ultrasound exam, and a rapid re-categorization of the casualties.\n\n### Final answer\nyes"
+    },
+    {
+      "pubid": "11035130",
+      "gold": "yes",
+      "pred": "no",
+      "generation": "### Reasoning\nThe study suggests that patients who have been on methotrexate and FA for more than 1 yr may be able to stop their FA without an increase in toxicity or a clinically important decrease in the efficacy of methotrexate.\n\n### Final answer\nno"
+    },
+    {
+      "pubid": "16968876",
+      "gold": "maybe",
+      "pred": "yes",
+      "generation": "### Reasoning\nIn this study, patients' self-reported pain and dysphagia were found to be independent prognostic factors for survival in advanced NSCLC patients. These symptoms together with patient's gender and performance status could be used to define risk groups.\n\n### Final answer\nyes"
+    },
+    {
+      "pubid": "18540901",
+      "gold": "yes",
+      "pred": "yes",
+      "generation": "### Reasoning\nOur results suggest that the beta1Gly49Ser polymorphism and the TACC haplotype in ADRB2 gene may be associated with TTN.\n\n### Final answer\nyes"
+    },
+    {
+      "pubid": "17621202",
+      "gold": "maybe",
+      "pred": "yes",
+      "generation": "### Reasoning\nPresurgical shaving of the incision site increases the postsurgical infection rate after spinal surgery.\n\n### Final answer\nyes"
+    },
+    {
+      "pubid": "16816043",
+      "gold": "maybe",
+      "pred": "yes",
+      "generation": "### Reasoning\nLay people and health professionals have different views on breaching confidentiality to protect a wife from her husband's STD. The patient's stated intentions to protect his wife and to inform her of the disease had the greatest impact on acceptability.\n\n### Final answer\nyes"
+    },
+    {
+      "pubid": "23497210",
+      "gold": "no",
+      "pred": "no",
+      "generation": "### Reasoning\nThe use of pharmaceutical claims data to identify women with depression during pregnancy may be a more sensitive indicator than hospital records. This has important implications for the use of antidepressants in pregnancy, and the need for prospective studies to determine the safety of these drugs.\n\n### Final answer\nno"
+    },
+    {
+      "pubid": "21952349",
+      "gold": "yes",
+      "pred": "no",
+      "generation": "### Reasoning\nRemote postischemic conditioning did not reduce the increase in troponin or the secondary end point. The results were similar in the diabetic subgroup.\n\n### Final answer\nno"
+    },
+    {
+      "pubid": "21712147",
+      "gold": "no",
+      "pred": "yes",
+      "generation": "### Reasoning\nIn this study, we found that the FXD strategy was cost-effective compared with FRC strategy in enhancing quality of life among HIV/AIDS patients.\n\n### Final answer\nyes"
+    },
+    {
+      "pubid": "25311479",
+      "gold": "yes",
+      "pred": "no",
+      "generation": "### Reasoning\nThe results suggest that the inverse equity hypothesis does not apply to cancer screening in middle-income countries. Instead, the results suggest that the magnitude of economic inequalities in cancer screening is more closely related to overall levels of coverage than to the income level of the country.\n\n### Final answer\nno"
+    },
+    {
+      "pubid": "20602784",
+      "gold": "yes",
+      "pred": "yes",
+      "generation": "### Reasoning\nThe results of this study suggest that the choice of statistical measure and geographic scale is important when monitoring racial disparities in breast cancer mortality. Census tract data and RD statistics are recommended for small area analyses.\n\n### Final answer\nyes"
+    },
+    {
+      "pubid": "25588461",
+      "gold": "yes",
+      "pred": "yes",
+      "generation": "### Reasoning\nOur results suggest that a-tDCS might be a promising tool to investigate the presence of residual conscious awareness in DOC patients, by unmasking the presence of preserved cortical excitability and connectivity, which might be the substrate of fragmentary behavioral patterns.\n\n### Final answer\nyes"
+    },
+    {
+      "pubid": "12913878",
+      "gold": "yes",
+      "pred": "yes",
+      "generation": "### Reasoning\nLITT induces locoregional opening of the BBB. This effect allows a locoregional passage of chemotherapeutic agents into brain tissue. This novel approach might be a promising concept for adjuvant glioma therapy.\n\n### Final answer\nyes"
+    },
+    {
+      "pubid": "16769333",
+      "gold": "yes",
+      "pred": "yes",
+      "generation": "### Reasoning\nPreoperative TBS is a safe and useful procedure in newborns with EA, allowing a more accurate diagnosis and improving surgical treatment.\n\n### Final answer\nyes"
+    },
+    {
+      "pubid": "22497340",
+      "gold": "yes",
+      "pred": "yes",
+      "generation": "### Reasoning\nThe horizontal canal ocular reflex is influenced by otolith organs input.\n\n### Final answer\nyes"
+    },
+    {
+      "pubid": "10223070",
+      "gold": "maybe",
+      "pred": "yes",
+      "generation": "### Reasoning\nThe available evidence suggests that appendiceal perforation is a risk factor for subsequent tubal infertility or ectopic pregnancy. However, the quality of the studies is poor and the true risk may be lower than that reported.\n\n### Final answer\nyes"
+    },
+    {
+      "pubid": "8566975",
+      "gold": "no",
+      "pred": "no",
+      "generation": "### Reasoning\nThe data suggest that there is no significant serovar specific immunity to N. gonorrhoeae.\n\n### Final answer\nno"
+    },
+    {
+      "pubid": "9427037",
+      "gold": "yes",
+      "pred": "yes",
+      "generation": "### Reasoning\nVascular endothelial proliferation patterns are useful in grading astrocytomas. The GFAP-vWF double labeling technique is a useful method to study vascular endothelial proliferation in brain tumors.\n\n### Final answer\nyes"
+    },
+    {
+      "pubid": "28359277",
+      "gold": "no",
+      "pred": "yes",
+      "generation": "### Reasoning\nThe results of this study suggest that healthier lifestyles may lead to less utilization of healthcare resources.\n\n### Final answer\nyes"
+    },
+    {
+      "pubid": "11411430",
+      "gold": "maybe",
+      "pred": "yes",
+      "generation": "### Reasoning\nThe clinical pregnancy rate was significantly higher in the group with antral follicle>6 compared to that in the group with antral follicle<or = 6. The cancellation rate was significantly higher in the group with antral follicle<or = 6 compared to that in the group with antral follicle>or = 6. The results of this preliminary study suggest that antral follicle assessment may serve as additional information in predicting in vitro fertilization outcome.\n\n### Final answer\nyes"
+    },
+    {
+      "pubid": "16809243",
+      "gold": "no",
+      "pred": "no",
+      "generation": "### Reasoning\nFetal gender was not associated with the risk of having an ED visit for asthma during pregnancy. It was also not associated with adverse pregnancy outcomes among women who had an asthma ED visit during pregnancy.\n\n### Final answer\nno"
+    },
+    {
+      "pubid": "17276182",
+      "gold": "yes",
+      "pred": "yes",
+      "generation": "### Reasoning\nA KCNQ1 mutation that is not associated with AF in the absence of hypertension or aging is converted into a stretch-sensitive channel when expressed in the context of cell swelling/stretch. This KCNQ1 mutation may represent a link between genetic and environmental factors in the pathogenesis of AF.\n\n### Final answer\nyes"
+    },
+    {
+      "pubid": "21123461",
+      "gold": "yes",
+      "pred": "yes",
+      "generation": "### Reasoning\nCircumferences scale to height, but with lower powers than weight. Consequently, WC/height and HC/height are also negatively scaled indexes. These observations have important implications for the development of normative data and the application of WC/height and HC/height as risk indexes.\n\n### Final answer\nyes"
+    },
+    {
+      "pubid": "27858166",
+      "gold": "yes",
+      "pred": "yes",
+      "generation": "### Reasoning\nThe severity of aortic injury is associated with the anatomy of the aortic arch. The aortic arch angle is a useful anatomical parameter to predict the severity of aortic injury.\n\n### Final answer\nyes"
+    },
+    {
+      "pubid": "18243752",
+      "gold": "maybe",
+      "pred": "no",
+      "generation": "### Reasoning\nLocal excision with irradiation of the whole chest wall and internal mammary chain is the treatment of choice for node negative breast cancer. Post-mastectomy radiotherapy including internal mammary chain only is adequate in node negative breast cancer.\n\n### Final answer\nno"
+    },
+    {
+      "pubid": "22758782",
+      "gold": "no",
+      "pred": "no",
+      "generation": "### Reasoning\nIn this study, we did not find a difference in morbidity, mortality, or cost of hospitalization between patients who received regional anesthesia and patients who received general anesthesia for surgery for hip fracture.\n\n### Final answer\nno"
+    },
+    {
+      "pubid": "19482903",
+      "gold": "yes",
+      "pred": "yes",
+      "generation": "### Reasoning\nThe results of this study suggest that (.)Vo(2)peak is a valid measure of (.)Vo(2)max in children who have spina bifida and are ambulatory.\n\n### Final answer\nyes"
+    },
+    {
+      "pubid": "25752912",
+      "gold": "no",
+      "pred": "no",
+      "generation": "### Reasoning\nThe probability of PND and TOPFA for fetal anomaly was not statistically different between ART-conceived and spontaneously conceived fetuses with CHD. However, a trend towards a lower probability of PND and TOPFA before 24 weeks of gestation was observed for ART-conceived fetuses.\n\n### Final answer\nno"
+    },
+    {
+      "pubid": "21946341",
+      "gold": "no",
+      "pred": "no",
+      "generation": "### Reasoning\nCFAEs recorded during AF and SRF recorded during sinus rhythm are not significantly correlated. Therefore, CFAEs may not be an adequate surrogate for SRF during mapping of left atrial tissue.\n\n### Final answer\nno"
+    },
+    {
+      "pubid": "19302863",
+      "gold": "yes",
+      "pred": "yes",
+      "generation": "### Reasoning\nThe use of cyanoacrylate in intestinal anastomosis is a good and reliable alternative to sutures.\n\n### Final answer\nyes"
+    },
+    {
+      "pubid": "24245816",
+      "gold": "yes",
+      "pred": "yes",
+      "generation": "### Reasoning\nTrabecular bone properties are related to the primary stability of miniscrews. Trabecular bone with higher BMD and trabecular number, and lower trabecular separation and trabecular separation, provides higher levels of primary stability.\n\n### Final answer\nyes"
+    },
+    {
+      "pubid": "24666444",
+      "gold": "no",
+      "pred": "no",
+      "generation": "### Reasoning\nAlthough there is a suggestion of a July effect on genitourinary and overall complication rates, this is not statistically significant on multivariate analysis. There is no evidence to suggest a July effect on in-hospital mortality after major cancer surgery.\n\n### Final answer\nno"
+    },
+    {
+      "pubid": "19913785",
+      "gold": "no",
+      "pred": "no",
+      "generation": "### Reasoning\nRoutine insertion of an ENBD tube after endoscopic clearance of CBD stones does not seem to improve the clinical course in patients with choledocholithiasis-induced acute cholangitis. However, a prospective, randomized, controlled trial with a longer follow-up period is needed to confirm this result.\n\n### Final answer\nno"
+    },
+    {
+      "pubid": "11970923",
+      "gold": "yes",
+      "pred": "yes",
+      "generation": "### Reasoning\nRetinal haemorrhages are a rare finding after a convulsive episode. If found, they should prompt further investigation to exclude child abuse or other systemic disorder.\n\n### Final answer\nyes"
+    },
+    {
+      "pubid": "20121683",
+      "gold": "yes",
+      "pred": "yes",
+      "generation": "### Reasoning\nPatients in rural and regional practices are willing participants in community-based medical education, and their involvement is likely to enhance the educational experience for students and the quality of care they receive.\n\n### Final answer\nyes"
+    },
+    {
+      "pubid": "27281318",
+      "gold": "yes",
+      "pred": "yes",
+      "generation": "### Reasoning\nFemoral tunnel lengths of greater than 20 mm can be created with a flexible reamer system at 90\u00b0 of knee flexion. The lateral structures of the knee are safe with this technique.\n\n### Final answer\nyes"
+    },
+    {
+      "pubid": "12846929",
+      "gold": "yes",
+      "pred": "yes",
+      "generation": "### Reasoning\nLung cancer patients of lower socioeconomic status have a poorer quality of life than affluent patients at the time of diagnosis. However, at follow-up assessment there was no significant difference between patient groups. This may be due to the fact that the follow-up assessment was carried out only three months after initial treatment. Further research is needed to examine the impact of socioeconomic status on quality of life in lung cancer patients over a longer period of time.\n\n### Final answer\nyes"
+    },
+    {
+      "pubid": "22023714",
+      "gold": "no",
+      "pred": "no",
+      "generation": "### Reasoning\nThe study did not find significant difference in postnatal quality of life between women with normal delivery and caesarean section. Postnatal home visit was recommended to improve quality of life. Further research should focus on the quality of caesarean section and the impact of vaginal birth after caesarean section on quality of life.\n\n### Final answer\nno"
+    },
+    {
+      "pubid": "16046584",
+      "gold": "yes",
+      "pred": "yes",
+      "generation": "### Reasoning\nThese data suggest that uNK cells may play a role in the pathogenesis of irregular bleeding in HT users. Further studies are required to determine the mechanism of this association.\n\n### Final answer\nyes"
+    },
+    {
+      "pubid": "19398929",
+      "gold": "no",
+      "pred": "no",
+      "generation": "### Reasoning\nA rapid growth rate is not a useful predictor of neoplasm in GB polyps. Therefore, a close follow-up strategy is appropriate for small GB polyps, and those that grow rapidly should be managed as if they were non-neoplastic.\n\n### Final answer\nno"
+    },
+    {
+      "pubid": "28143468",
+      "gold": "yes",
+      "pred": "yes",
+      "generation": "### Reasoning\nThe results of this study suggest that the strategic use of PMS is a useful tool for enhancing performance in terms of improved processes. Moreover, the results also suggest that the degree of perceived managerial discretion is a significant mediator in the relationship between the strategic use of PMS and improved processes.\n\n### Final answer\nyes"
+    },
+    {
+      "pubid": "9483814",
+      "gold": "yes",
+      "pred": "no",
+      "generation": "### Reasoning\nParacervical anaesthesia with 0.5% Bupivacain does not offer additional advantages in abortion induction with gemeprost in the second trimester. The main advantages of this technique are probably to be found in operative abortion.\n\n### Final answer\nno"
+    },
+    {
+      "pubid": "22720085",
+      "gold": "yes",
+      "pred": "yes",
+      "generation": "### Reasoning\nInsulin resistance may be an important mediator in the association between hyperglycemia and CVD risk.\n\n### Final answer\nyes"
+    },
+    {
+      "pubid": "9542484",
+      "gold": "no",
+      "pred": "no",
+      "generation": "### Reasoning\nThe obstetric files of the patients studied did not show any improvement in obstetric practice after the completion of the PEP. The reasons for this are discussed.\n\n### Final answer\nno"
+    },
+    {
+      "pubid": "15489384",
+      "gold": "yes",
+      "pred": "yes",
+      "generation": "### Reasoning\nA reduction in spasticity is associated with a subsequent improvement in arm function. This relationship is more marked in patients treated with botulinum toxin. The results suggest that reduction of spasticity may be a useful, but not a sufficient, therapeutic target.\n\n### Final answer\nyes"
+    },
+    {
+      "pubid": "23794696",
+      "gold": "no",
+      "pred": "no",
+      "generation": "### Reasoning\nThe amount of space closure over three months was very similar between the three groups. The results suggest that the bracket-ligature combination has a minor influence, if any, on the amount of space closure.\n\n### Final answer\nno"
+    },
+    {
+      "pubid": "20549895",
+      "gold": "no",
+      "pred": "no",
+      "generation": "### Reasoning\nThe results of this study show that residents' health habits are far from ideal. Future doctors should be encouraged to adopt healthy behaviors and to be vaccinated according to the recommendations of the World Health Organization.\n\n### Final answer\nno"
+    },
+    {
+      "pubid": "18714572",
+      "gold": "maybe",
+      "pred": "yes",
+      "generation": "### Reasoning\nVaginal lesions have a natural history similar to cervical lesions. Vaginal lesions could be used as a complementary method to detect cervical lesions in women at high risk.\n\n### Final answer\nyes"
+    },
+    {
+      "pubid": "8910148",
+      "gold": "yes",
+      "pred": "yes",
+      "generation": "### Reasoning\nTransesophageal echocardiography is a useful and practical tool to assess left ventricular function in brain-dead donors. A FAC of less than 50% in the donor predicts left ventricular dysfunction in the recipient. However, even in this group, the long-term outcome is not significantly different from that of patients with a FAC above 50% in the donor.\n\n### Final answer\nyes"
+    },
+    {
+      "pubid": "10548670",
+      "gold": "yes",
+      "pred": "yes",
+      "generation": "### Reasoning\nThe NIHSS score is less sensitive to cerebral infarction in the left hemisphere than in the right hemisphere. This bias in the NIHSS score may obscure the true severity of illness in patients with left hemisphere strokes.\n\n### Final answer\nyes"
+    },
+    {
+      "pubid": "26907557",
+      "gold": "yes",
+      "pred": "yes",
+      "generation": "### Reasoning\nThe VMPA to the TMJ is a safe and effective approach that provides excellent exposure and access for various TMJ surgeries. This approach may reduce the risk of injury to the auriculotemporal nerve and other complications.\n\n### Final answer\nyes"
+    },
+    {
+      "pubid": "22876568",
+      "gold": "no",
+      "pred": "no",
+      "generation": "### Reasoning\nVitamin D deficiency is not a feature of CD. However, non-obese CD patients have higher 25(OH)D levels than non-obese normal children. This suggests that obesity may be an important factor in vitamin D status.\n\n### Final answer\nno"
+    },
+    {
+      "pubid": "26370095",
+      "gold": "yes",
+      "pred": "no",
+      "generation": "### Reasoning\nThe financial incentive intervention is not cost-effective in the short term, but may be in the long term. Additional research is required to reduce uncertainty.\n\n### Final answer\nno"
+    },
+    {
+      "pubid": "25488308",
+      "gold": "no",
+      "pred": "yes",
+      "generation": "### Reasoning\nThe insertion angle of 45\u00b0 is recommended for miniscrews in the posterior mandible, because it is the angle that provides the best cortical anchorage. The insertion of miniscrews in the posterior mandible is safe, even in patients with inter-radicular spaces less than 3 mm.\n\n### Final answer\nyes"
+    },
+    {
+      "pubid": "22617083",
+      "gold": "yes",
+      "pred": "yes",
+      "generation": "### Reasoning\nOlder psychiatric inpatients reported less dysfunctional coping strategies than younger patients. Personality traits, social supports, and gender were significant predictors of coping strategies. Age, personality disorder, and Axis I diagnosis were not significant predictors of coping strategies. The results suggest that personality disorder may moderate the relationship between age and coping strategies.\n\n### Final answer\nyes"
+    },
+    {
+      "pubid": "21214884",
+      "gold": "no",
+      "pred": "no",
+      "generation": "### Reasoning\nThe results of this study do not support the hypothesis that 'high-risk' HPVs are present in breast milk.\n\n### Final answer\nno"
+    },
+    {
+      "pubid": "23321509",
+      "gold": "yes",
+      "pred": "yes",
+      "generation": "### Reasoning\nQC is feasible, safe and effective in selected patients with EOC relapse. Tumour burden and previous chemotherapy are the most important prognostic factors. QC may select patients for subsequent systemic chemotherapy.\n\n### Final answer\nyes"
+    },
+    {
+      "pubid": "16827975",
+      "gold": "no",
+      "pred": "no",
+      "generation": "### Reasoning\nThe results of this study suggest that chemotherapy is an independent prognostic factor in advanced non-small cell lung carcinoma. This treatment should be proposed to patients with a good performance status.\n\n### Final answer\nno"
+    },
+    {
+      "pubid": "18179827",
+      "gold": "yes",
+      "pred": "yes",
+      "generation": "### Reasoning\nTopical ropivacaine hydrochloride is an effective analgesic for the first 24 hours after tonsillectomy in children. However, it does not have a beneficial effect on other post-operative parameters.\n\n### Final answer\nyes"
+    },
+    {
+      "pubid": "14872327",
+      "gold": "yes",
+      "pred": "yes",
+      "generation": "### Reasoning\nPain is a frequent and long-lasting problem in psychiatric patients. The most important risk factors for pain were depression and the number of past admissions to psychiatric hospitals. Pain is often neglected in psychiatric patients. More attention should be paid to pain problems in psychiatric patients.\n\n### Final answer\nyes"
+    },
+    {
+      "pubid": "24809662",
+      "gold": "no",
+      "pred": "no",
+      "generation": "### Reasoning\nConcomitant MUS and AA repair does not improve the OAB component of MUI symptoms more than MUS alone. However, because of the high prevalence of postoperative UTI, clinicians should consider a more judicious use of MUS in this patient population.\n\n### Final answer\nno"
+    },
+    {
+      "pubid": "12805495",
+      "gold": "maybe",
+      "pred": "no",
+      "generation": "### Reasoning\nFor patients with a history of lobar ICH, the risk of ICH recurrence with anticoagulation outweighs the benefit of thromboembolic stroke prevention. For patients with a history of deep ICH, the balance of risks and benefits is more favorable, but the optimal strategy may depend on the patient's risk of thromboembolic stroke.\n\n### Final answer\nno"
+    },
+    {
+      "pubid": "11458136",
+      "gold": "maybe",
+      "pred": "no",
+      "generation": "### Reasoning\nManaged care has little effect on the likelihood of having a usual source of care for the privately insured and Medicaid beneficiaries. For the uninsured, managed care penetration is associated with a lower likelihood of having a usual source of care and a usual physician. Having a usual physician is associated with lower unmet medical needs for the insured but less so for the uninsured.\n\n### Final answer\nno"
+    },
+    {
+      "pubid": "22236315",
+      "gold": "no",
+      "pred": "yes",
+      "generation": "### Reasoning\nMedicaid patients with breast or CRC cancer who live farther from their providers are more likely to be diagnosed with later stage disease. Travel time is a better indicator of travel burden than travel distance.\n\n### Final answer\nyes"
+    },
+    {
+      "pubid": "17051586",
+      "gold": "no",
+      "pred": "no",
+      "generation": "### Reasoning\nOur results do not support the hypothesis that maternal FA use reduces the risk of heart anomalies in DS.\n\n### Final answer\nno"
+    },
+    {
+      "pubid": "25007420",
+      "gold": "maybe",
+      "pred": "yes",
+      "generation": "### Reasoning\nThe results suggest that Francophones may have better mental health outcomes than non-Francophones in rural areas, but not in urban areas. The reasons for these differences are not clear and may include differences in health status, access to health care, and use of health care services.\n\n### Final answer\nyes"
+    },
+    {
+      "pubid": "26556589",
+      "gold": "no",
+      "pred": "no",
+      "generation": "### Reasoning\nAchilles tendon structure was not altered by a 10\u00a0km run in people with T1DM with good glycaemic control. This may be due to the low intensity of the run. Further research is required to determine if Achilles tendon structure is altered by maximal loading in people with T1DM.\n\n### Final answer\nno"
+    },
+    {
+      "pubid": "11079675",
+      "gold": "yes",
+      "pred": "yes",
+      "generation": "### Reasoning\nRadionuclide angiography demonstrated that RV function had not deteriorated in patients with preserved RVEF before PVR. However, patients with impaired RV function preoperatively did not benefit from PVR. We conclude that patients with impaired RV function before PVR are unlikely to benefit from the operation and that those patients should be offered alternative forms of management.\n\n### Final answer\nyes"
+    },
+    {
+      "pubid": "21459725",
+      "gold": "no",
+      "pred": "no",
+      "generation": "### Reasoning\np53 and PCNA expression is significantly lower in XGC than in GBC. The premalignant potential of XGC is low, and it is important to recognize XGC clinically and radiologically to avoid unnecessary surgery.\n\n### Final answer\nno"
+    },
+    {
+      "pubid": "11867487",
+      "gold": "maybe",
+      "pred": "no",
+      "generation": "### Reasoning\nThe results of this study suggest that there is a need for further research to determine whether headgear can prevent concussion. In addition, there is a need to educate players and coaches about the limitations of headgear in preventing concussion.\n\n### Final answer\nno"
+    },
+    {
+      "pubid": "12765819",
+      "gold": "yes",
+      "pred": "yes",
+      "generation": "### Reasoning\nThe patient's clinical course and imaging findings strongly suggest that the SSDH was caused by a ruptured intracranial aneurysm. This case highlights the importance of careful follow-up for patients with a history of SAH.\n\n### Final answer\nyes"
+    },
+    {
+      "pubid": "24507422",
+      "gold": "yes",
+      "pred": "yes",
+      "generation": "### Reasoning\nQuantitative shape analysis is promising for differentiating FFT from carotid plaque. However, a prospective study is required to validate these initial findings.\n\n### Final answer\nyes"
+    },
+    {
+      "pubid": "18568290",
+      "gold": "maybe",
+      "pred": "no",
+      "generation": "### Reasoning\nIntradialytic changes of ET-1 were not implicated in the pathogenesis of intradialytic hypotension. However, rebound hypertension may be associated with increased ET-1 release.\n\n### Final answer\nno"
+    },
+    {
+      "pubid": "18667100",
+      "gold": "no",
+      "pred": "no",
+      "generation": "### Reasoning\nRisk factors for suicidal behavior did not differ by polarity. The findings suggest that suicide prevention efforts should focus on risk factors common to both polarities.\n\n### Final answer\nno"
+    },
+    {
+      "pubid": "20608141",
+      "gold": "no",
+      "pred": "no",
+      "generation": "### Reasoning\nFluctuating PSA levels are not a predictor of a different risk of cancer detection or clinical and pathological stage. Pre-operative PSA behaviour does not predict the subsequent histological findings. In patients with flu-PSA, the timing of the biopsy does not seem to be critical.\n\n### Final answer\nno"
+    },
+    {
+      "pubid": "25986020",
+      "gold": "yes",
+      "pred": "yes",
+      "generation": "### Reasoning\nSustained zero CLABSI rate is possible in the NICU with a strong commitment to infection prevention practices.\n\n### Final answer\nyes"
+    },
+    {
+      "pubid": "17598882",
+      "gold": "yes",
+      "pred": "yes",
+      "generation": "### Reasoning\nOur findings suggest that genetic factors may also influence breast cancer prognosis. Prospective studies are needed to identify the specific genetic variants involved.\n\n### Final answer\nyes"
+    },
+    {
+      "pubid": "16403186",
+      "gold": "no",
+      "pred": "no",
+      "generation": "### Reasoning\nThe results do not support the hypothesis that the AVPR1A GATA or complex repeats are associated with hypersexuality or uninhibited people-seeking in PEA-BP probands.\n\n### Final answer\nno"
+    },
+    {
+      "pubid": "25940336",
+      "gold": "yes",
+      "pred": "no",
+      "generation": "### Reasoning\nOur study suggests that residency selection criteria such as USMLE Step 2 scores and number of clinical honors are only weakly correlated with objective measures of resident performance. However, AOA membership is associated with higher global evaluation scores by faculty.\n\n### Final answer\nno"
+    },
+    {
+      "pubid": "24014276",
+      "gold": "yes",
+      "pred": "yes",
+      "generation": "### Reasoning\nIn this nationwide cohort study, optimism was associated with a decreased risk of death among the oldest-old. However, the association was only significant in women.\n\n### Final answer\nyes"
+    },
+    {
+      "pubid": "18359123",
+      "gold": "no",
+      "pred": "no",
+      "generation": "### Reasoning\nThe merger of Blekinge Hospital has not led to a significant improvement in quality. The employees' assessment of the economical effects is negative. The merger has not been a success from the employees' perspective.\n\n### Final answer\nno"
+    },
+    {
+      "pubid": "26113007",
+      "gold": "no",
+      "pred": "no",
+      "generation": "### Reasoning\nThe prevalence of clinically significant Bolton tooth-size discrepancy is high in Saudi patients and is not significantly associated with either the sagittal molar relationship or the arch form.\n\n### Final answer\nno"
+    },
+    {
+      "pubid": "18222909",
+      "gold": "yes",
+      "pred": "yes",
+      "generation": "### Reasoning\nThe results suggest that pectin methylesterase activity and low-methylated pectin content may be involved in cold acclimation and de-acclimation processes.\n\n### Final answer\nyes"
+    },
+    {
+      "pubid": "12407608",
+      "gold": "maybe",
+      "pred": "yes",
+      "generation": "### Reasoning\nPrepuncture ultrasound imaging significantly improves the success rate and decreases the incidence of arterial puncture in patients in whom the internal jugular vein cannot be identified by respiratory jugular venodilation. However, the advantage of ultrasound imaging in this group may be offset by the increased time and cost involved.\n\n### Final answer\nyes"
+    },
+    {
+      "pubid": "19836806",
+      "gold": "no",
+      "pred": "no",
+      "generation": "### Reasoning\nBody mass index is not significantly associated with prostate specific antigen in men without prostate cancer. Prostate specific antigen does not need to be adjusted for body mass index in clinical settings.\n\n### Final answer\nno"
+    },
+    {
+      "pubid": "17076091",
+      "gold": "maybe",
+      "pred": "no",
+      "generation": "### Reasoning\nPatients with OSA have a higher VO2max than the general population. However, patients with severe OSA have a lower VO2max than those without OSA. This difference was not observed after either medical or surgical therapy for OSA.\n\n### Final answer\nno"
+    },
+    {
+      "pubid": "18496363",
+      "gold": "no",
+      "pred": "yes",
+      "generation": "### Reasoning\nIn this cohort of severely injured trauma patients, female gender was independently associated with a decreased risk of multiple organ failure and nosocomial infection. This association was observed in both young and old age groups. The observed gender dimorphism is likely to be mediated by hormonal factors.\n\n### Final answer\nyes"
+    },
+    {
+      "pubid": "14551704",
+      "gold": "yes",
+      "pred": "yes",
+      "generation": "### Reasoning\nThe results of this study indicate that communication with terminally ill patients can be taught. The described course model is a useful instrument for improving physicians' communication behavior.\n\n### Final answer\nyes"
+    },
+    {
+      "pubid": "22532370",
+      "gold": "yes",
+      "pred": "yes",
+      "generation": "### Reasoning\nThe results of this study suggest that carotid artery pulsatility index and resistance index are increased in young obese males and may be useful and early sonographic markers of obesity-related vascular dysfunction.\n\n### Final answer\nyes"
+    },
+    {
+      "pubid": "22656647",
+      "gold": "yes",
+      "pred": "yes",
+      "generation": "### Reasoning\nThe study suggests that socioeconomic status is associated with acceptance of preventive home visits, but that the association is partly explained by the invitational procedures. The results indicate that the preventive home visits may have a positive effect on reducing health inequalities.\n\n### Final answer\nyes"
+    },
+    {
+      "pubid": "22683044",
+      "gold": "yes",
+      "pred": "yes",
+      "generation": "### Reasoning\nOpen access publishing seems to have a positive impact on citations count in intensive care medicine. However, the effect of open access on citations count seems to diminish over time.\n\n### Final answer\nyes"
+    },
+    {
+      "pubid": "15502995",
+      "gold": "no",
+      "pred": "no",
+      "generation": "### Reasoning\nThe early adopter of new drugs does not exist. Early adopters of one drug group are not early adopters of other drug groups. The observed associations between different indicators of drug adoption were low to moderate. The results suggest that the early adopter of drugs is a concept that does not exist in reality.\n\n### Final answer\nno"
+    },
+    {
+      "pubid": "21658267",
+      "gold": "yes",
+      "pred": "yes",
+      "generation": "### Reasoning\nThe results suggest that improvements in clinical services are strongly associated with reductions in U5MR, while improvements in outreach services are associated with declines in U5MR in the African region. Improvements in family and community services are associated with declines in U5MR in the 30 countries but not in the African subset. The results also suggest that nutritional status and breastfeeding practices are important determinants of child survival in the African region.\n\n### Final answer\nyes"
+    },
+    {
+      "pubid": "21850494",
+      "gold": "yes",
+      "pred": "yes",
+      "generation": "### Reasoning\nThe main prognostic factors for HRS are the ESLD etiology and the initial serum creatinine and urinary sodium. Other factors such as treatment modality, dialysis modality, and pre-existing renal disease are not prognostic.\n\n### Final answer\nyes"
+    },
+    {
+      "pubid": "26778755",
+      "gold": "maybe",
+      "pred": "no",
+      "generation": "### Reasoning\nThe PIBS points are not representative of the vaginal dose. The rectovaginal point is the most appropriate point to evaluate the vaginal dose. The use of dose-volume parameters is recommended.\n\n### Final answer\nno"
+    },
+    {
+      "pubid": "20187289",
+      "gold": "no",
+      "pred": "no",
+      "generation": "### Reasoning\nThe prescription-based approach of Stock et al. seems to be a poor choice for identifying children with asthma. The results obtained in the KiGGS survey suggest that a more detailed analysis of the prescription data is needed to identify the most appropriate criteria for asthma identification.\n\n### Final answer\nno"
+    },
+    {
+      "pubid": "27615402",
+      "gold": "maybe",
+      "pred": "no",
+      "generation": "### Reasoning\nThe results suggest that familial drinking patterns are not transmitted over a 10-year period. However, the study is based on self-reported data and the results may be subject to recall and social desirability bias.\n\n### Final answer\nno"
+    },
+    {
+      "pubid": "20297950",
+      "gold": "yes",
+      "pred": "yes",
+      "generation": "### Reasoning\nFenofibrate treatment significantly reduced the percentage of time with SpO(2)<90% and the number of obstructive apnoeas, although there was no significant change in the AHI. The clinical significance of these findings needs to be determined in further studies.\n\n### Final answer\nyes"
+    },
+    {
+      "pubid": "12595848",
+      "gold": "yes",
+      "pred": "yes",
+      "generation": "### Reasoning\nPatients with CHF who received outpatient care that included visits to both general medicine and cardiology clinics had a lower risk of death than patients who received either cardiology visits only or general medicine visits only. These results suggest that patients with CHF may benefit from access to both primary care and specialty care.\n\n### Final answer\nyes"
+    },
+    {
+      "pubid": "20064872",
+      "gold": "yes",
+      "pred": "yes",
+      "generation": "### Reasoning\nAn elevated PV and a higher initial prednisolone dose predict a longer duration of steroid therapy in PMR. A high PV, female sex and HLA-DRB1*0101 or -*0401 alleles predict the late development of GCA.\n\n### Final answer\nyes"
+    },
+    {
+      "pubid": "18019905",
+      "gold": "no",
+      "pred": "yes",
+      "generation": "### Reasoning\nMaternal mortality audit is a powerful tool to identify causes and contributing factors to maternal deaths. These differ between settings. This illustrates the importance of local solutions to reduce maternal deaths.\n\n### Final answer\nyes"
+    },
+    {
+      "pubid": "22825590",
+      "gold": "yes",
+      "pred": "no",
+      "generation": "### Reasoning\nThe study suggests that alcohol intake, \u03b3-glutamyltransferase, waist circumference and HIV infection are important predictors of BP and CSWA changes in Africans. The results also suggest that the conversion from optimal BP to hypertension is not only a result of unhealthy lifestyles.\n\n### Final answer\nno"
+    },
+    {
+      "pubid": "10135926",
+      "gold": "yes",
+      "pred": "yes",
+      "generation": "### Reasoning\nThe data suggest that the time required to perform oral endotracheal intubation is significantly longer in the helicopter environment. However, the frequency of successful intubation was not significantly different between the two settings. The reasons for the increase in time required to intubate in the helicopter environment are unclear. Further study is required to determine if this delay is clinically significant.\n\n### Final answer\nyes"
+    },
+    {
+      "pubid": "24139705",
+      "gold": "yes",
+      "pred": "no",
+      "generation": "### Reasoning\nThe IDA function by itself is insufficient to improve glycaemic control. However, when combined with telemonitoring/teleconsultation, it may help low users to achieve a similar improvement in glycaemic control as high users.\n\n### Final answer\nno"
+    },
+    {
+      "pubid": "11926574",
+      "gold": "no",
+      "pred": "no",
+      "generation": "### Reasoning\nHepatitis G virus and TT virus are not more frequent in patients with cryptogenic chronic liver disease than in patients with chronic hepatitis C virus infection. The observed low prevalence of hepatitis G virus infection in this population suggests that this agent is unlikely to be of major importance in the development of cryptogenic chronic liver disease.\n\n### Final answer\nno"
+    },
+    {
+      "pubid": "18594195",
+      "gold": "yes",
+      "pred": "yes",
+      "generation": "### Reasoning\nThe characteristics of refusers in this study differ from those in other studies. This may be due to the fact that in this study, all potential participants were invited personally. The reasons given by the refusers for refusing to participate were practical in nature. The results of this study may help to identify groups of older people who are at risk of being excluded from intervention programs.\n\n### Final answer\nyes"
+    },
+    {
+      "pubid": "25614468",
+      "gold": "no",
+      "pred": "no",
+      "generation": "### Reasoning\nIn the preoperative staging of gastric cancer, EUS is superior to MRI and MDCT for T staging, whereas MDCT is superior for N staging. Adding MRI to MDCT or EUS did not result in a significant improvement in sensitivity.\n\n### Final answer\nno"
+    },
+    {
+      "pubid": "16296668",
+      "gold": "no",
+      "pred": "no",
+      "generation": "### Reasoning\nA simple bedside assessment is insufficient to exclude aspiration in patients with acute stroke. The addition of a cough assessment and a check for changes in level of consciousness may improve its predictive value.\n\n### Final answer\nno"
+    },
+    {
+      "pubid": "19520213",
+      "gold": "no",
+      "pred": "no",
+      "generation": "### Reasoning\nThere is dissatisfaction with the training and support received by radiologists in the investigation of suspected child abuse. This may have a detrimental effect on the quality of radiology input into the multidisciplinary assessment of child abuse.\n\n### Final answer\nno"
+    },
+    {
+      "pubid": "18378554",
+      "gold": "no",
+      "pred": "no",
+      "generation": "### Reasoning\nWandering and PNA are not equivalent concepts. Wandering is a component of PNA, but not all PNA behaviors are wandering.\n\n### Final answer\nno"
+    },
+    {
+      "pubid": "17306983",
+      "gold": "yes",
+      "pred": "yes",
+      "generation": "### Reasoning\nSize-reducing aortoplasty with external reinforcement is a safe and effective procedure in selected patients with ascending aortic dilatation. The procedure is associated with low morbidity and mortality and stable results in long-term follow-up.\n\n### Final answer\nyes"
+    },
+    {
+      "pubid": "26879871",
+      "gold": "yes",
+      "pred": "yes",
+      "generation": "### Reasoning\nThe results suggest that neighbourhood ethnic density may have a differential effect on depression diagnosis and antidepressant use for different ethnic groups. Further research is needed to understand the mechanisms behind these findings.\n\n### Final answer\nyes"
+    },
+    {
+      "pubid": "24336869",
+      "gold": "maybe",
+      "pred": "yes",
+      "generation": "### Reasoning\nRoutine ambulance data can be used to identify hotspots of violence. This data could be used to target police resources, but also to identify assaults that are unknown to the police. This study suggests that data-crossover between agencies is feasible and could be used to target interventions.\n\n### Final answer\nyes"
+    },
+    {
+      "pubid": "16962519",
+      "gold": "no",
+      "pred": "no",
+      "generation": "### Reasoning\nThe results of this study suggest that uterine myomas do not necessarily increase in volume during pregnancy. A decrease in volume was observed in the majority of cases.\n\n### Final answer\nno"
+    },
+    {
+      "pubid": "18307476",
+      "gold": "yes",
+      "pred": "yes",
+      "generation": "### Reasoning\nThe results suggest that income support programs may be important determinants of population health. The findings also suggest that the elderly may be a particularly responsive group to changes in income support programs.\n\n### Final answer\nyes"
+    },
+    {
+      "pubid": "15151701",
+      "gold": "yes",
+      "pred": "yes",
+      "generation": "### Reasoning\nThe reliability of implicit chart review is highly dependent on the clinical condition. For conditions with a more developed evidence base, such as diabetes and hypertension, implicit chart review is a promising method for assessing the quality of care. For conditions with a less developed evidence base, such as COPD, the method is less promising. We conclude that implicit chart review is a useful method for assessing the quality of care for chronic conditions with a well-developed evidence base.\n\n### Final answer\nyes"
+    },
+    {
+      "pubid": "21889895",
+      "gold": "no",
+      "pred": "yes",
+      "generation": "### Reasoning\nResidents' CT ordering behavior did not change significantly after the lecture. However, residents reported that they educated patients about radiation exposure, and other physician groups requested radiation education lectures. This study suggests that radiation education may be a useful first step in altering ordering behavior.\n\n### Final answer\nyes"
+    },
+    {
+      "pubid": "23025584",
+      "gold": "no",
+      "pred": "no",
+      "generation": "### Reasoning\nThe results of this study do not support the hypothesis that stress increases imitation of drinking behavior. However, the results do not exclude the possibility that stress may increase alcohol consumption in situations where drinking is not imitated.\n\n### Final answer\nno"
+    },
+    {
+      "pubid": "16872243",
+      "gold": "no",
+      "pred": "yes",
+      "generation": "### Reasoning\nAlgorithms are as sensitive as GI for causality assessment of drug related events. They are less specific, but this is not a problem if the aim is to identify drug related events. Algorithms are therefore useful tools to support the assessment of causality of spontaneously reported adverse drug reactions.\n\n### Final answer\nyes"
+    },
+    {
+      "pubid": "25394614",
+      "gold": "maybe",
+      "pred": "yes",
+      "generation": "### Reasoning\nIn this population-based study, early surfactant administration was associated with a higher incidence of CLD and mortality. However, the impact of this strategy on other important outcomes such as duration of ventilation and hospital stay was more favourable.\n\n### Final answer\nyes"
+    },
+    {
+      "pubid": "10381996",
+      "gold": "no",
+      "pred": "no",
+      "generation": "### Reasoning\nThe clinical presentation of patients with ACS is nonspecific, and clinicians are unable to accurately identify patients with ACS on the basis of history and physical examination. CXR is required to identify clinically unsuspected ACS.\n\n### Final answer\nno"
+    },
+    {
+      "pubid": "26134053",
+      "gold": "maybe",
+      "pred": "yes",
+      "generation": "### Reasoning\nActive outcome feedback is not a standard component of EM training programs in Canada. There is a perceived educational value to outcome feedback, but it is not routinely performed. Future research should examine the feasibility and impact of incorporating outcome feedback into EM residency training.\n\n### Final answer\nyes"
+    },
+    {
+      "pubid": "12098035",
+      "gold": "yes",
+      "pred": "yes",
+      "generation": "### Reasoning\nThe treatment of patients with AC was improved under the care of laparoscopic specialists. Prospective, randomized trials are needed to confirm this finding.\n\n### Final answer\nyes"
+    },
+    {
+      "pubid": "12963175",
+      "gold": "yes",
+      "pred": "yes",
+      "generation": "### Reasoning\nThe results of the present study allow a prediction of the progression of valvar aortic stenosis. This prediction is of special importance when the indication for surgery is not valvar insufficiency but the necessity of a coronary artery bypass operation.\n\n### Final answer\nyes"
+    },
+    {
+      "pubid": "19468282",
+      "gold": "maybe",
+      "pred": "yes",
+      "generation": "### Reasoning\nThe sacral sparing criteria, especially S4-5 PP, are more accurate predictors for chronic phase-independent ambulation than the currently used distinction between complete and incomplete SCI. Therefore, determination between complete and incomplete SCI in the acute phase may not be clinically relevant for prognostication of chronic phase-independent ambulation.\n\n### Final answer\nyes"
+    },
+    {
+      "pubid": "21481154",
+      "gold": "yes",
+      "pred": "yes",
+      "generation": "### Reasoning\nThe adoption of DH guidance in the Anglia region was associated with a marked improvement in survival from gynaecological cancer. This improvement was not explained by changes in treatment or case mix. We conclude that the DH guidance has had a beneficial effect on survival.\n\n### Final answer\nyes"
+    },
+    {
+      "pubid": "25371231",
+      "gold": "maybe",
+      "pred": "yes",
+      "generation": "### Reasoning\nVitamin D3 insufficiency or deficiency is widespread in patients with OCD lesions. A possible correlation between vitamin D3 deficiency and the development of OCD lesions should be investigated in further studies.\n\n### Final answer\nyes"
+    },
+    {
+      "pubid": "18158048",
+      "gold": "yes",
+      "pred": "no",
+      "generation": "### Reasoning\nThe incidence of viable germ cell elements within the testicular remnant associated with the vanishing testes syndrome is low. Based on our experience, we believe that routine surgical exploration is not indicated in the management of this entity.\n\n### Final answer\nno"
+    },
+    {
+      "pubid": "21256734",
+      "gold": "no",
+      "pred": "no",
+      "generation": "### Reasoning\nPain intensity at admission does not predict opioid response. Patients with moderate opioid escalation and/or adverse effects should be offered a different treatment approach.\n\n### Final answer\nno"
+    },
+    {
+      "pubid": "26548832",
+      "gold": "yes",
+      "pred": "yes",
+      "generation": "### Reasoning\nWe observed high correlations between PRO data captured via FTE-dependent versus non-FTE-dependent methodologies. We also observed no difference in PROs of baseline pain and functional disability between FTE-dependent versus non-FTE-dependent methodologies. We conclude that PRO data captured via FTE-dependent versus non-FTE-dependent methodologies are reliable and interchangeable.\n\n### Final answer\nyes"
+    },
+    {
+      "pubid": "22012962",
+      "gold": "yes",
+      "pred": "yes",
+      "generation": "### Reasoning\nThe association of marital status with mortality varies by gender and age. Living arrangements are important determinants of health in middle age. The impact of marital status on mortality decreases with age.\n\n### Final answer\nyes"
+    },
+    {
+      "pubid": "18435678",
+      "gold": "no",
+      "pred": "no",
+      "generation": "### Reasoning\nFetal thrombocytopenia is not a specific finding in Kell alloimmunized pregnancies. The incidence of clinically significant thrombocytopenia is low in Kell alloimmunized pregnancies, including those with severe hydrops. Fetal thrombocytopenia is more common and clinically significant in RhD alloimmunized pregnancies.\n\n### Final answer\nno"
+    },
+    {
+      "pubid": "22680064",
+      "gold": "yes",
+      "pred": "yes",
+      "generation": "### Reasoning\nUltrasound is a useful tool to predict the presentation of twin A at delivery. The accuracy of ultrasound to predict the same presentation at delivery improves with advancing gestational age.\n\n### Final answer\nyes"
+    },
+    {
+      "pubid": "22365295",
+      "gold": "no",
+      "pred": "no",
+      "generation": "### Reasoning\nThe rate of CLABSIs in this low-risk group was 0.6%. The data suggest that routine antibiotic prophylaxis is not necessary for TIVAD placement in this population.\n\n### Final answer\nno"
+    },
+    {
+      "pubid": "25779009",
+      "gold": "maybe",
+      "pred": "yes",
+      "generation": "### Reasoning\nThe results of this study suggest that the NF EN 13727 standard is not adapted for the evaluation of antiseptics used in gynecology and dermatology. The proposed modifications could be considered for the future improvement of the standard.\n\n### Final answer\nyes"
+    },
+    {
+      "pubid": "27338535",
+      "gold": "no",
+      "pred": "no",
+      "generation": "### Reasoning\nCurrent risk calculators are not accurate predictors of SSO or SSI after open VHR. Prospective studies are needed to develop and validate risk calculators specific to this patient population.\n\n### Final answer\nno"
+    },
+    {
+      "pubid": "21346501",
+      "gold": "yes",
+      "pred": "yes",
+      "generation": "### Reasoning\nThe results of this study suggest that students' performances on year 2 CPEs could be used to identify those students at risk for failing a senior CPE. This information could then be used to target these students for educational interventions.\n\n### Final answer\nyes"
+    },
+    {
+      "pubid": "18708308",
+      "gold": "no",
+      "pred": "no",
+      "generation": "### Reasoning\nA simple and practical intervention such as mailing out a summary of current evidence to surgeons did not result in a change in practice in this instance. More forceful measures such as formal guidelines or audit and feedback may be required to change practice in this instance.\n\n### Final answer\nno"
+    },
+    {
+      "pubid": "25887165",
+      "gold": "yes",
+      "pred": "yes",
+      "generation": "### Reasoning\nThe results of the present study suggest that sensation in the nasal tip will recover gradually after microfat injections.\n\n### Final answer\nyes"
+    },
+    {
+      "pubid": "16776337",
+      "gold": "yes",
+      "pred": "no",
+      "generation": "### Reasoning\nThe clinical features and outcome of patients with pituitary apoplexy are not significantly influenced by the histological features of the lesion.\n\n### Final answer\nno"
+    },
+    {
+      "pubid": "22668852",
+      "gold": "no",
+      "pred": "no",
+      "generation": "### Reasoning\nAfrican American women did not require fewer calories than non-AA women to maintain weight in a controlled feeding study. The high prevalence of obesity in AA women may result, in part, from a higher calorie intake than non-AA women.\n\n### Final answer\nno"
+    },
+    {
+      "pubid": "7497757",
+      "gold": "no",
+      "pred": "no",
+      "generation": "### Reasoning\nPostoperative euthyroid sick syndrome is a predictable and universal response to severe illness. Temperature during CPB does not seem to influence the development of this syndrome.\n\n### Final answer\nno"
+    },
+    {
+      "pubid": "11943048",
+      "gold": "yes",
+      "pred": "yes",
+      "generation": "### Reasoning\nHospice residents received more regular treatment of daily pain than nonhospice residents. Although hospice residents were more likely to receive opioids, they were less likely to receive analgesics not recommended by AMDA. The results suggest that hospice care may improve the management of pain at the end of life.\n\n### Final answer\nyes"
+    },
+    {
+      "pubid": "20306735",
+      "gold": "yes",
+      "pred": "yes",
+      "generation": "### Reasoning\nThe ODT programme in West Africa is generally well received by the trainees. However, there is need to improve the training allowance, duration of the course, accommodation and incentives for trainers and training hospitals.\n\n### Final answer\nyes"
+    },
+    {
+      "pubid": "18507507",
+      "gold": "yes",
+      "pred": "yes",
+      "generation": "### Reasoning\nThe promise of specialty pharmaceuticals: increased life expectancy, improved quality of life, enhanced workplace productivity, decreased burden of disease, and reduced health care spending comes at a significant cost. These agents require special handling, administration, patient education, clinical support, and risk mitigation. Additionally, specialty drugs require distribution systems that ensure appropriate patient selection and data collection. With the specialty pharmaceutical pipeline overflowing with new medicines and an aging population increasingly relying on these novel treatments to treat common diseases, the challenge of managing the costs associated with these agents can be daunting. Aided by sophisticated pharmacoeconomic models to assess value, the cost impacts of these specialty drugs can be appropriately controlled.\n\n### Final answer\nyes"
+    },
+    {
+      "pubid": "12006913",
+      "gold": "no",
+      "pred": "no",
+      "generation": "### Reasoning\nThe relative importance of risk factors differs between sexes. The risk associated with serum cholesterol, blood pressure, and smoking is similar in both sexes. However, diabetes, fasting glucose, triglycerides, and alcohol consumption are more important risk factors for women than for men.\n\n### Final answer\nno"
+    },
+    {
+      "pubid": "17691856",
+      "gold": "maybe",
+      "pred": "yes",
+      "generation": "### Reasoning\nThe results suggest that there are differences in the perceived competence of rural and urban midwives. However, it is possible that these differences are not due to a lack of competence in rural midwives, but rather to a lack of access to continuing professional development opportunities. The findings suggest that rural midwives may require targeted support to ensure that they have access to the same opportunities for professional development as their urban colleagues.\n\n### Final answer\nyes"
+    },
+    {
+      "pubid": "27050489",
+      "gold": "yes",
+      "pred": "yes",
+      "generation": "### Reasoning\nThe prevalence of idiopathic misty mesentery is 7% in our institution. Obesity seems to be the most important triggering cause.\n\n### Final answer\nyes"
+    },
+    {
+      "pubid": "24977765",
+      "gold": "yes",
+      "pred": "no",
+      "generation": "### Reasoning\nPediatric patients with concussion are not following ED discharge instructions regarding RTP and return to normal activities. Future studies should focus on barriers to compliance and development of patient- and family-centered interventions.\n\n### Final answer\nno"
+    },
+    {
+      "pubid": "19130332",
+      "gold": "yes",
+      "pred": "yes",
+      "generation": "### Reasoning\nThe application of QC in a swine model of arterial injury significantly reduced blood loss and lactate levels. The use of QC was associated with a significant increase in hematocrit levels. The use of QC was associated with a significant increase in body temperature. The observed changes in nerve tissue suggest a possible neurotoxic effect.\n\n### Final answer\nyes"
+    },
+    {
+      "pubid": "23949294",
+      "gold": "yes",
+      "pred": "yes",
+      "generation": "### Reasoning\nOur results suggest that, despite the limitations of the study, it is feasible to achieve and maintain VL suppression over time in a resource-limited setting. However, the risk of emergence of viral resistance should be considered, especially in patients exposed to first- or second-line regimens.\n\n### Final answer\nyes"
+    },
+    {
+      "pubid": "18926458",
+      "gold": "no",
+      "pred": "no",
+      "generation": "### Reasoning\nOctogenarians undergoing carotid endarterectomy have a low morbidity and mortality rate. This group of patients should not be excluded from carotid endarterectomy based on age alone.\n\n### Final answer\nno"
+    },
+    {
+      "pubid": "10749257",
+      "gold": "yes",
+      "pred": "yes",
+      "generation": "### Reasoning\nThe MQSA has had a positive impact on mammography quality in North Carolina. The percentage of facilities meeting quality standards increased significantly between 1993-1994 and 1995.\n\n### Final answer\nyes"
+    },
+    {
+      "pubid": "10158597",
+      "gold": "yes",
+      "pred": "yes",
+      "generation": "### Reasoning\nA dedicated discharge coordinator can improve the quality of discharge planning, but there is no evidence that this results in a more effective use of beds or a more timely or effective provision of community services after discharge.\n\n### Final answer\nyes"
+    },
+    {
+      "pubid": "22251324",
+      "gold": "no",
+      "pred": "no",
+      "generation": "### Reasoning\nThe results of this study suggest that the selection process for dental students at this institution is not predictive of academic performance. Other factors, such as socio-economic status, may be more important predictors of academic performance.\n\n### Final answer\nno"
+    },
+    {
+      "pubid": "22117569",
+      "gold": "yes",
+      "pred": "yes",
+      "generation": "### Reasoning\nThe findings suggest that the Model is feasible in community palliative care settings. The model has the potential to be adapted and applied in other settings.\n\n### Final answer\nyes"
+    },
+    {
+      "pubid": "14631523",
+      "gold": "no",
+      "pred": "no",
+      "generation": "### Reasoning\nThe results of this study suggest that the prognosis of children with low-grade cerebellar astrocytoma is excellent, and that the histological sub-classification and grading of these tumours is of no prognostic value.\n\n### Final answer\nno"
+    },
+    {
+      "pubid": "23810330",
+      "gold": "yes",
+      "pred": "yes",
+      "generation": "### Reasoning\nThe results of this study suggest that IONM is associated with a significantly lower rate of urogenital and anorectal morbidity after TME.\n\n### Final answer\nyes"
+    },
+    {
+      "pubid": "19027440",
+      "gold": "yes",
+      "pred": "yes",
+      "generation": "### Reasoning\nThe findings suggest that fears of recurrence are relatively stable over time and are not strongly influenced by current illness-related factors. Instead, they are predicted by pre-treatment factors. This has important implications for the development of interventions to reduce fears of recurrence.\n\n### Final answer\nyes"
+    },
+    {
+      "pubid": "19142546",
+      "gold": "no",
+      "pred": "no",
+      "generation": "### Reasoning\nLeft ventricular regional wall motion and the global left ventricular ejection fraction did not change after fibrous tissue resection in endomyocardial fibrosis patients. The improvement in clinical status may be explained by the reduction of ventricular diastolic dysfunction.\n\n### Final answer\nno"
+    },
+    {
+      "pubid": "9363244",
+      "gold": "yes",
+      "pred": "no",
+      "generation": "### Reasoning\nThe results of this study do not support the hypothesis that occupational exposure to ionizing radiation in a nuclear power plant affects conception and pregnancy.\n\n### Final answer\nno"
+    },
+    {
+      "pubid": "27818079",
+      "gold": "yes",
+      "pred": "yes",
+      "generation": "### Reasoning\nThe retromandibular transparotid approach is a safe and reliable option for the surgical treatment of most condylar fractures, allowing for a fast and easy access to the fracture site, a good exposure, and a quick and accurate reduction.\n\n### Final answer\nyes"
+    },
+    {
+      "pubid": "27096199",
+      "gold": "no",
+      "pred": "no",
+      "generation": "### Reasoning\nViral co-infection does not seem to influence the severity of ARI. However, bacterial superinfection and lack of pneumococcal vaccination are important factors that increase the severity of the disease.\n\n### Final answer\nno"
+    },
+    {
+      "pubid": "12040336",
+      "gold": "no",
+      "pred": "no",
+      "generation": "### Reasoning\nAmong elderly patients with acute myocardial infarction complicated by cardiogenic shock, access to revascularization services at the index hospital was not associated with a lower risk of death.\n\n### Final answer\nno"
+    },
+    {
+      "pubid": "15918864",
+      "gold": "yes",
+      "pred": "yes",
+      "generation": "### Reasoning\nPostpartum women's learning needs are important and largely unmet, regardless of socioeconomic status. Given the potential impact of unmet learning needs on women's health and health care costs, efforts are needed to identify more effective ways to meet women's learning needs.\n\n### Final answer\nyes"
+    },
+    {
+      "pubid": "21361755",
+      "gold": "no",
+      "pred": "no",
+      "generation": "### Reasoning\nThe authors found no statistical difference in the surgical outcomes or complications between patients with cervical stenosis with myelopathy secondary to degenerative changes and those with segmental OPLL treated with laminoplasty.\n\n### Final answer\nno"
+    },
+    {
+      "pubid": "10490564",
+      "gold": "yes",
+      "pred": "yes",
+      "generation": "### Reasoning\nHII events are common in patients with ischaemic heart disease, and are significantly associated with preceding hypotension. Prospective studies are required to determine whether treatment of hypotension will reduce the incidence of ischaemic events in this group.\n\n### Final answer\nyes"
+    },
+    {
+      "pubid": "23375036",
+      "gold": "yes",
+      "pred": "yes",
+      "generation": "### Reasoning\nThe OraQuick\u00ae HIV-1/2 Assay in sputum is a valid tool for HIV surveillance among TB patients in a TB/HIV co-infected population.\n\n### Final answer\nyes"
+    },
+    {
+      "pubid": "16778275",
+      "gold": "no",
+      "pred": "no",
+      "generation": "### Reasoning\nThe study suggests that routine CXR after TBB is not necessary, especially in patients with symptoms suggestive of pneumothorax. In this group of patients, clinical follow-up is sufficient.\n\n### Final answer\nno"
+    },
+    {
+      "pubid": "27136599",
+      "gold": "yes",
+      "pred": "yes",
+      "generation": "### Reasoning\nThe study showed that rectal anastomosis without a diverting stoma is a safe procedure with a low rate of anastomotic leakage in gynaecological cancer patients undergoing colorectal surgery.\n\n### Final answer\nyes"
+    },
+    {
+      "pubid": "26200172",
+      "gold": "yes",
+      "pred": "yes",
+      "generation": "### Reasoning\nThe results of this study suggest that biofeedback training can be successfully employed to enhance athletes' psychophysiological control over competitive anxiety and to improve their athletic performance.\n\n### Final answer\nyes"
+    },
+    {
+      "pubid": "18783922",
+      "gold": "yes",
+      "pred": "no",
+      "generation": "### Reasoning\nThe study suggests that cytokines may not have a direct role in epilepsy. However, they may be useful as a diagnostic marker in SE.\n\n### Final answer\nno"
+    },
+    {
+      "pubid": "26820719",
+      "gold": "yes",
+      "pred": "no",
+      "generation": "### Reasoning\nColorectal cancer in young patients is not a distinct clinical entity. However, young patients have unique features that may warrant a more detailed workup and close follow-up.\n\n### Final answer\nno"
+    },
+    {
+      "pubid": "10798511",
+      "gold": "no",
+      "pred": "no",
+      "generation": "### Reasoning\nAlcohol intoxication, GCS score of 15, and unremarkable physical examination are reliable predictors of the absence of abdominal injury in patients with minor chest injury. Omission of CT in this group will not increase morbidity or mortality.\n\n### Final answer\nno"
+    },
+    {
+      "pubid": "24614789",
+      "gold": "yes",
+      "pred": "yes",
+      "generation": "### Reasoning\nLumbar drainage is an effective and safe treatment for postoperative CSF fistula after spine surgery.\n\n### Final answer\nyes"
+    },
+    {
+      "pubid": "23283159",
+      "gold": "yes",
+      "pred": "yes",
+      "generation": "### Reasoning\nObesity at the start of adolescence is a risk factor for the prevalence and persistence of wheezing among adolescents in a developing country.\n\n### Final answer\nyes"
+    },
+    {
+      "pubid": "16465002",
+      "gold": "yes",
+      "pred": "no",
+      "generation": "### Reasoning\nThe correlation between EtCO(2) and PaCO(2) in ELBW infants is poor. The degree of bias is such that the capnographic method is of limited value in the detection of either hypocarbia or hypercarbia in this group.\n\n### Final answer\nno"
+    },
+    {
+      "pubid": "24191126",
+      "gold": "yes",
+      "pred": "yes",
+      "generation": "### Reasoning\nCA72-4 is a useful marker for the differential diagnosis between ovarian endometrioma and ovarian cancer. A CA72-4 value>30 U/ml allows a safe follow-up of patients with ovarian endometriomas.\n\n### Final answer\nyes"
+    },
+    {
+      "pubid": "11567820",
+      "gold": "no",
+      "pred": "no",
+      "generation": "### Reasoning\nIncreasing the nerve length within the treatment volume did not improve pain relief. The results suggest that the maximal dose volume histogram is a more important predictor of pain relief than the absolute nerve length irradiated.\n\n### Final answer\nno"
+    },
+    {
+      "pubid": "19100463",
+      "gold": "yes",
+      "pred": "yes",
+      "generation": "### Reasoning\nThe ACMIA method is a suitable alternative to the MEIA method for therapeutic drug monitoring of tacrolimus.\n\n### Final answer\nyes"
+    },
+    {
+      "pubid": "12769830",
+      "gold": "no",
+      "pred": "yes",
+      "generation": "### Reasoning\nTumor depth is of prognostic importance in high-grade and large tumors. In this subset of tumors tumor depth should be included in prognostication.\n\n### Final answer\nyes"
+    },
+    {
+      "pubid": "10331115",
+      "gold": "yes",
+      "pred": "no",
+      "generation": "### Reasoning\nAmoxapine does not conform to the profile of the atypical antipsychotics. It is not an atypical antipsychotic.\n\n### Final answer\nno"
+    },
+    {
+      "pubid": "28056802",
+      "gold": "yes",
+      "pred": "yes",
+      "generation": "### Reasoning\nIn Thai patients after AMI, non-HDL-C is a better predictor of long-term MACE than LDL-C. However, further study is needed to confirm this finding.\n\n### Final answer\nyes"
+    },
+    {
+      "pubid": "24922528",
+      "gold": "no",
+      "pred": "no",
+      "generation": "### Reasoning\nParental factors did not moderate the association of pubertal stage and alcohol use in young adolescents.\n\n### Final answer\nno"
+    },
+    {
+      "pubid": "12630042",
+      "gold": "maybe",
+      "pred": "yes",
+      "generation": "### Reasoning\nThe patients' body mass index may be a prognostic factor in gastric cancer patients after gastrectomy.\n\n### Final answer\nyes"
+    },
+    {
+      "pubid": "21074975",
+      "gold": "yes",
+      "pred": "yes",
+      "generation": "### Reasoning\nThe data suggest that there are different levels of risk for transition to psychosis within the UHR group. The APS criteria may be subdivided into two subgroups, those with APS alone and those with APS+Trait, and the latter group may be at higher risk of transition to psychosis.\n\n### Final answer\nyes"
+    },
+    {
+      "pubid": "15388567",
+      "gold": "no",
+      "pred": "no",
+      "generation": "### Reasoning\nThe evidence base of sports medicine research is not always relevant or applicable to everyday practice. We suggest that more research should be carried out on injured athletes, and that the results of this research should be translated into practical guidelines that can be used by clinicians and athletes.\n\n### Final answer\nno"
+    },
+    {
+      "pubid": "10877371",
+      "gold": "yes",
+      "pred": "yes",
+      "generation": "### Reasoning\nThe prone position causes a significant decrease in anterior chamber depth in fellow eyes. This decrease is significantly less in eyes with pseudoexfoliation. We conclude that zonular weakness caused by pseudoexfoliation syndrome results in a more pronounced decrease in anterior chamber depth in the prone position.\n\n### Final answer\nyes"
+    },
+    {
+      "pubid": "19419587",
+      "gold": "yes",
+      "pred": "yes",
+      "generation": "### Reasoning\nSternal plating significantly increases sternal stability. The addition of a single plate to wires/cables closure significantly increases the intrathoracic pressure required to cause 2.0 mm sternal separation. The addition of a fourth plate further increases sternal stability.\n\n### Final answer\nyes"
+    },
+    {
+      "pubid": "12163782",
+      "gold": "yes",
+      "pred": "yes",
+      "generation": "### Reasoning\nNeutrophils isolated from the peripheral blood of patients after major trauma exhibit an enhanced migratory response to interleukin-8. This exaggerated migratory response may be a contributory factor in the pathogenesis of early posttraumatic ARDS.\n\n### Final answer\nyes"
+    },
+    {
+      "pubid": "16392897",
+      "gold": "maybe",
+      "pred": "yes",
+      "generation": "### Reasoning\nThe results suggest that laboratories using different reagents and protocols can obtain correlated results when using the same positive control cell line and quality control gene.\n\n### Final answer\nyes"
+    },
+    {
+      "pubid": "18537964",
+      "gold": "yes",
+      "pred": "yes",
+      "generation": "### Reasoning\nThere is a significant variation in the frequency and depth of medication history documentation across the specialties. This may have a negative impact on the quality of patient care.\n\n### Final answer\nyes"
+    },
+    {
+      "pubid": "17445978",
+      "gold": "no",
+      "pred": "yes",
+      "generation": "### Reasoning\nThe results of the study demonstrate that renal warm ischemia>30 min during LPN does not cause damage to renal function or to the renal parenchyma, and does not impair renal scintigraphy.\n\n### Final answer\nyes"
+    },
+    {
+      "pubid": "26348845",
+      "gold": "yes",
+      "pred": "yes",
+      "generation": "### Reasoning\nRPS is a useful adjunct to FS in the detection of glandular cell abnormalities. However, it has a high false-negative rate, and its use in a quality assurance program should be accompanied by a low threshold for colposcopy in selected patients.\n\n### Final answer\nyes"
+    },
+    {
+      "pubid": "12221908",
+      "gold": "yes",
+      "pred": "yes",
+      "generation": "### Reasoning\nThe HELLP syndrome is a severe complication of preeclampsia, with high maternal and perinatal morbidity and mortality. The association between the number of pregnancies and platelets count and creatinine clearance was observed. The inflammatory process is present in the HELLP syndrome.\n\n### Final answer\nyes"
+    },
+    {
+      "pubid": "22644412",
+      "gold": "yes",
+      "pred": "yes",
+      "generation": "### Reasoning\nThe technical factors of hepatic arterial embolization that significantly affect the prognosis of patients with HCC are tumor number of 3 or fewer, tumor size of 3 cm or smaller, and selective embolization.\n\n### Final answer\nyes"
+    },
+    {
+      "pubid": "26419377",
+      "gold": "yes",
+      "pred": "yes",
+      "generation": "### Reasoning\nAcetabular labral repair is a safe procedure when performed with stopped drills. The risk of injury to the pelvic cavity starts with 20\u00a0mm drill depth. The mean depth for all insertions was calculated as 31.7\u00a0mm (SD 2.6).\n\n### Final answer\nyes"
+    },
+    {
+      "pubid": "9142039",
+      "gold": "yes",
+      "pred": "yes",
+      "generation": "### Reasoning\nIn this study, we found that pediatric interns order more arterial blood gases than residents when caring for infants in the neonatal ICU. This difference is likely to be clinically insignificant, but it does suggest that further study is needed to determine if there is a learning curve for residents in ordering tests for critically ill infants.\n\n### Final answer\nyes"
+    },
+    {
+      "pubid": "18399830",
+      "gold": "yes",
+      "pred": "yes",
+      "generation": "### Reasoning\nThe acute phase response was significantly higher after RRP than after RALP. This experimental study suggests that RALP is less invasive than RRP.\n\n### Final answer\nyes"
+    },
+    {
+      "pubid": "15223779",
+      "gold": "yes",
+      "pred": "yes",
+      "generation": "### Reasoning\nc-Kit is expressed and activated in uveal melanoma cells. In contrast to cutaneous melanoma cells, uveal melanoma cells are dependent on c-kit for proliferation. Therefore, c-kit is a potential therapeutic target in uveal melanoma.\n\n### Final answer\nyes"
+    },
+    {
+      "pubid": "12377809",
+      "gold": "yes",
+      "pred": "yes",
+      "generation": "### Reasoning\nAnorectal endosonography is a valuable method for demonstrating dysfunction of the anal sphincter and/or the m. puborectalis in patients with dyschesia.\n\n### Final answer\nyes"
+    },
+    {
+      "pubid": "16678696",
+      "gold": "no",
+      "pred": "no",
+      "generation": "### Reasoning\nAlthough residents are involved in the care of most vascular patients, the rate of preoperative assessment is low. Emergent cases are associated with a higher rate of preoperative assessment, and same-day admitted patients are less likely to have a resident involved in the decision to operate. The rate of postoperative assessment is high, but the rate of follow-up in clinic is low. These data suggest that residents are not providing complete surgical care for most patients.\n\n### Final answer\nno"
+    },
+    {
+      "pubid": "12632437",
+      "gold": "yes",
+      "pred": "yes",
+      "generation": "### Reasoning\nExposure to farming and occupational exposures are associated with PSV and its subgroups. This may be due to exposure to infectious agents or to other substances.\n\n### Final answer\nyes"
+    },
+    {
+      "pubid": "10201555",
+      "gold": "yes",
+      "pred": "yes",
+      "generation": "### Reasoning\nLow serum chloride level is a risk factor for subsequent CVD mortality in the general population. This relation is independent of other risk factors, including levels of other serum electrolytes. The biological mechanism of this relation remains to be elucidated.\n\n### Final answer\nyes"
+    },
+    {
+      "pubid": "21342862",
+      "gold": "yes",
+      "pred": "yes",
+      "generation": "### Reasoning\nThe Turkish version of the EQ-5D is a valid instrument to measure quality of life in patients with acute coronary syndrome.\n\n### Final answer\nyes"
+    },
+    {
+      "pubid": "11481172",
+      "gold": "yes",
+      "pred": "yes",
+      "generation": "### Reasoning\nThe manic/mixed episode distinction in patients with bipolar disorder runs true over time.\n\n### Final answer\nyes"
+    },
+    {
+      "pubid": "17565137",
+      "gold": "yes",
+      "pred": "yes",
+      "generation": "### Reasoning\nThe antismoking advertisement was effective in changing non-smokers' perceptions of smoking in movies, but it had the unintended consequence of increasing current smokers' intentions to smoke in the future.\n\n### Final answer\nyes"
+    },
+    {
+      "pubid": "18041059",
+      "gold": "yes",
+      "pred": "yes",
+      "generation": "### Reasoning\nThe results of this meta-analysis suggest that the use of AI as adjuvant therapy in postmenopausal women with early breast cancer is associated with an increased risk of CVAE, although thromboembolic events are less frequent.\n\n### Final answer\nyes"
+    },
+    {
+      "pubid": "17274051",
+      "gold": "no",
+      "pred": "no",
+      "generation": "### Reasoning\nThe study suggests that there is no benefit to routine neck dissection in patients with a single node involvement, and that radiotherapy is an adequate treatment modality for patients with a single node involvement. However, patients with more than one involved node should be offered neck dissection.\n\n### Final answer\nno"
+    },
+    {
+      "pubid": "26460153",
+      "gold": "yes",
+      "pred": "yes",
+      "generation": "### Reasoning\nIn our study, octogenarian patients undergoing a cardiac reoperation showed a high in- and long-term mortality rate. However, survivors were living at home with preserved quality of life.\n\n### Final answer\nyes"
+    },
+    {
+      "pubid": "24061619",
+      "gold": "no",
+      "pred": "yes",
+      "generation": "### Reasoning\nThere was no difference in 30-day readmission, band-related reoperation, or postoperative BMI/%EWL among the groups. However, there was a trend toward shorter OR time and LOS with anterior sutures. Posterior sutures were associated with a longer LOS. Prospective, randomized trials are needed to further elucidate the ideal technique for HHR during LAGB.\n\n### Final answer\nyes"
+    },
+    {
+      "pubid": "19640728",
+      "gold": "yes",
+      "pred": "yes",
+      "generation": "### Reasoning\nSingle-valve replacement is a safe procedure in patients with double prostheses and active PVE, when only one valve seems infected. In these patients, TEE is the method of choice for the preoperative diagnosis.\n\n### Final answer\nyes"
+    },
+    {
+      "pubid": "22154448",
+      "gold": "no",
+      "pred": "no",
+      "generation": "### Reasoning\nEpidural analgesia is a safe technique for patients submitted to cytoreductive surgery and HIPEC, when the coagulation status is checked before catheter removal.\n\n### Final answer\nno"
+    },
+    {
+      "pubid": "11146778",
+      "gold": "yes",
+      "pred": "no",
+      "generation": "### Reasoning\nThe APACHE II score is not a reliable marker of physiological impairment in emergency surgical patients. The initial APACHE II score is of little value for risk assessment and monitoring of treatment effects. The APACHE II score at admission to the ICU is a poor predictor of mortality. The APACHE II score on postoperative day 10 is a more reliable predictor of mortality than the score at admission to the ICU.\n\n### Final answer\nno"
+    },
+    {
+      "pubid": "8199520",
+      "gold": "no",
+      "pred": "no",
+      "generation": "### Reasoning\nFamily caregivers of frail elderly have unmet needs. Physicians can play a key role in identifying frail elderly at risk for caregiver stress and in providing support to caregivers.\n\n### Final answer\nno"
+    },
+    {
+      "pubid": "9100537",
+      "gold": "no",
+      "pred": "yes",
+      "generation": "### Reasoning\nA swirling pattern of epithelial cells may be helpful in distinguishing PBD from NPBD. However, the lack of a swirling pattern does not exclude the diagnosis of PBD.\n\n### Final answer\nyes"
+    },
+    {
+      "pubid": "26418441",
+      "gold": "yes",
+      "pred": "yes",
+      "generation": "### Reasoning\nOptical diagnosis of diminutive colonic polyps is accurate and cost effective. A cut and discard approach would have resulted in a saving of $319.77 per patient.\n\n### Final answer\nyes"
+    },
+    {
+      "pubid": "15995461",
+      "gold": "yes",
+      "pred": "yes",
+      "generation": "### Reasoning\nThe findings support the hypothesis that there is a relationship between the rate of road traffic deaths and the rate of other forms of injury death. The findings also support the hypothesis that there is a relationship between the rate of road traffic deaths and the rate of injury death in the retail trade and construction industries.\n\n### Final answer\nyes"
+    },
+    {
+      "pubid": "23224030",
+      "gold": "yes",
+      "pred": "no",
+      "generation": "### Reasoning\nThe results of this study suggest that individuals with type 1 diabetes in Europe do not consume a high atherogenic diet. However, there is a need to improve adherence to dietary recommendations, particularly for saturated fat, cholesterol, fibre and possibly fat.\n\n### Final answer\nno"
+    },
+    {
+      "pubid": "17910536",
+      "gold": "yes",
+      "pred": "yes",
+      "generation": "### Reasoning\nThe results of this study indicate that teaching text comprehension strategies to adults with mild ID is feasible and can be effective. The results also suggest that the effects of such instruction are best measured by tests of general reading comprehension.\n\n### Final answer\nyes"
+    },
+    {
+      "pubid": "12070552",
+      "gold": "no",
+      "pred": "no",
+      "generation": "### Reasoning\nThe results of this study suggest that antibiotics have no role in the management of patients undergoing tonsillectomy.\n\n### Final answer\nno"
+    },
+    {
+      "pubid": "18182265",
+      "gold": "yes",
+      "pred": "yes",
+      "generation": "### Reasoning\nDW images are useful in the detection of endometrial cancer. When DW images and fused DW images/T2-weighted images are used in addition to the T2-weighted images, the detection sensitivity is significantly increased.\n\n### Final answer\nyes"
+    },
+    {
+      "pubid": "15841770",
+      "gold": "yes",
+      "pred": "yes",
+      "generation": "### Reasoning\nThe results suggest that inhaled steroids are more effective than cromones in reducing hospital admissions for asthma in children.\n\n### Final answer\nyes"
+    },
+    {
+      "pubid": "10781708",
+      "gold": "no",
+      "pred": "yes",
+      "generation": "### Reasoning\nThe incidence of venous thrombosis in internal medical patients is low, but is significantly increased in patients with malignancy. The results suggest that prophylaxis with low molecular weight heparin or intermittent pneumatic compression might be justified in all internal medical patients, but that a more intensive approach is required in patients with malignancy.\n\n### Final answer\nyes"
+    },
+    {
+      "pubid": "26561905",
+      "gold": "yes",
+      "pred": "yes",
+      "generation": "### Reasoning\nThe teleoncology model of care described in this study was safe and feasible for the delivery of chemotherapy in a remote Australian town. Further research is required to determine whether similar models of care could be implemented in other settings.\n\n### Final answer\nyes"
+    },
+    {
+      "pubid": "26536001",
+      "gold": "no",
+      "pred": "no",
+      "generation": "### Reasoning\nTumoral sst2a IHC did not show additional value compared to SRS uptake in predicting GEP-NET response to PRRT.\n\n### Final answer\nno"
+    },
+    {
+      "pubid": "22266735",
+      "gold": "yes",
+      "pred": "no",
+      "generation": "### Reasoning\nThe IADPSG strategy is not cost-effective in the Canadian setting, unless postdelivery care is provided to reduce future diabetes incidence.\n\n### Final answer\nno"
+    },
+    {
+      "pubid": "15052394",
+      "gold": "no",
+      "pred": "no",
+      "generation": "### Reasoning\nThe results of this study suggest that the higher rates of depression in women are not accounted for by differential symptom reporting.\n\n### Final answer\nno"
+    },
+    {
+      "pubid": "17894828",
+      "gold": "yes",
+      "pred": "no",
+      "generation": "### Reasoning\nThe data do not support the hypothesis that ACE is a useful predictor of SH in people with Type 1 diabetes.\n\n### Final answer\nno"
+    },
+    {
+      "pubid": "18274917",
+      "gold": "no",
+      "pred": "no",
+      "generation": "### Reasoning\nLow-tone SD is not a precursor of Meniere's disease. Patients with low-tone SD and vertigo should be followed up carefully.\n\n### Final answer\nno"
+    },
+    {
+      "pubid": "22350859",
+      "gold": "yes",
+      "pred": "yes",
+      "generation": "### Reasoning\nPictorial HWLs with didactic textual content are more effective than pictorial HWLs with testimonial textual content. However, the relative impact of these two types of textual content may differ by educational attainment. Graphic imagery of diseased organs is more effective than graphic imagery of human suffering.\n\n### Final answer\nyes"
+    },
+    {
+      "pubid": "15041506",
+      "gold": "yes",
+      "pred": "yes",
+      "generation": "### Reasoning\nFear of anaphylaxis and/or cyst dissemination is the main reason surgeons in Jordan are not adopting minimal-access techniques for the treatment of liver hydatid cysts. Further studies are required to determine the incidence of these complications and to develop strategies to prevent them.\n\n### Final answer\nyes"
+    },
+    {
+      "pubid": "25280365",
+      "gold": "yes",
+      "pred": "yes",
+      "generation": "### Reasoning\nClinicians and CPs have different perspectives regarding the clinical significance of RBC-M terms. CPs may not report all RBC-M, and clinicians may not understand all terms. Standardization of terminology and improved communication between CPs and clinicians may improve patient care.\n\n### Final answer\nyes"
+    },
+    {
+      "pubid": "7860319",
+      "gold": "yes",
+      "pred": "yes",
+      "generation": "### Reasoning\nThe data suggest that 30-day hospital mortality rates are a reasonable proxy for 180-day hospital mortality rates. However, the data also suggest that the 30-day period is not long enough to capture the full impact of hospital care.\n\n### Final answer\nyes"
+    },
+    {
+      "pubid": "24352924",
+      "gold": "yes",
+      "pred": "yes",
+      "generation": "### Reasoning\nUltrasound is a feasible and repeatable method to confirm Schanz pin placement in extremity fractures, but it underestimates the true length of protrusion. This technique may be useful in austere environments to confirm Schanz pin placement, but it should be used as an adjunct to direct palpation.\n\n### Final answer\nyes"
+    },
+    {
+      "pubid": "23571528",
+      "gold": "no",
+      "pred": "maybe",
+      "generation": "### Reasoning\nThe second prototype of the SSC device has shown promise as a potential tool for hot flash measurement. However, further improvements are needed to increase its accuracy and acceptability.\n\n### Final answer\nmaybe"
+    },
+    {
+      "pubid": "22348433",
+      "gold": "yes",
+      "pred": "yes",
+      "generation": "### Reasoning\nPartial expander deflation prior to radiotherapy may exacerbate the adverse effects of radiotherapy in breast reconstruction.\n\n### Final answer\nyes"
+    },
+    {
+      "pubid": "20538207",
+      "gold": "no",
+      "pred": "yes",
+      "generation": "### Reasoning\nTemperature monitoring is easy to perform during kidney graft preservation. The new Biotainer storage can maintains a low temperature level for a long time. We recommend that temperature be monitorized during kidney graft preservation.\n\n### Final answer\nyes"
+    },
+    {
+      "pubid": "20197761",
+      "gold": "maybe",
+      "pred": "no",
+      "generation": "### Reasoning\nIBS experts are less likely than nonexperts to believe IBS is a diagnosis of exclusion. Experts are also more likely to make a positive diagnosis of IBS and to order fewer tests. Beliefs about IBS as a diagnosis of exclusion may influence testing.\n\n### Final answer\nno"
+    },
+    {
+      "pubid": "21394762",
+      "gold": "yes",
+      "pred": "yes",
+      "generation": "### Reasoning\nWomen with POP and pelvic pain are more likely to have associated defecatory symptoms. Further studies are needed to determine if treatment of prolapse or associated anal rectal disorders will alleviate the symptoms.\n\n### Final answer\nyes"
+    },
+    {
+      "pubid": "12442934",
+      "gold": "yes",
+      "pred": "yes",
+      "generation": "### Reasoning\nThe results of this study suggest that ibuprofen increases blood loss associated with major orthopaedic surgery.\n\n### Final answer\nyes"
+    },
+    {
+      "pubid": "17192736",
+      "gold": "no",
+      "pred": "no",
+      "generation": "### Reasoning\nUreteroscopy is an effective method for the removal of lower ureteric calculi without the use of fluoroscopy. The procedure is safe and feasible with a success rate of 94.2%.\n\n### Final answer\nno"
+    },
+    {
+      "pubid": "14652839",
+      "gold": "no",
+      "pred": "no",
+      "generation": "### Reasoning\nThe sequence of clamping does not influence the number of emboli passing through the Superficial Femoral Arteries. Current smoking is a more important predictor of embolisation.\n\n### Final answer\nno"
+    },
+    {
+      "pubid": "12145243",
+      "gold": "yes",
+      "pred": "yes",
+      "generation": "### Reasoning\nLower FPG at diagnosis is associated with a reduced risk for many diabetes complications and may be a useful target for early detection strategies.\n\n### Final answer\nyes"
+    },
+    {
+      "pubid": "25571931",
+      "gold": "maybe",
+      "pred": "no",
+      "generation": "### Reasoning\nThe results of this study suggest that elderly patients have a poor knowledge of stroke symptoms and lack of confidence in the response of emergency services. These findings highlight the need for public health campaigns aimed at increasing the awareness of stroke symptoms and the importance of calling 911 when they occur.\n\n### Final answer\nno"
+    },
+    {
+      "pubid": "19108857",
+      "gold": "yes",
+      "pred": "yes",
+      "generation": "### Reasoning\nThe occurrence of cerebro-mediastinal tuberculosis in a child with a probable Say-Barber-Miller syndrome is a rare event. We discuss a possible causative link between this syndrome and the occurrence of tuberculosis. The case we describe underlines the importance of a systematic search for tuberculosis in children with a probable Say-Barber-Miller syndrome.\n\n### Final answer\nyes"
+    },
+    {
+      "pubid": "18719011",
+      "gold": "no",
+      "pred": "no",
+      "generation": "### Reasoning\nThe prevalence of overweight in young adulthood is not necessarily determined by that in childhood. The prevalence of overweight in young adulthood depends on the whole life course, including the timing and intensity of the accumulation of excess body fat.\n\n### Final answer\nno"
+    },
+    {
+      "pubid": "23621776",
+      "gold": "no",
+      "pred": "no",
+      "generation": "### Reasoning\nIn this nationally representative sample, a history of unintended pregnancy was not significantly associated with desire for sterilization reversal.\n\n### Final answer\nno"
+    },
+    {
+      "pubid": "12970636",
+      "gold": "no",
+      "pred": "no",
+      "generation": "### Reasoning\nEarly discharge does not affect the adequacy of newborn metabolic screening. Although early discharge infants have a higher initial inadequate specimen rate, they have a higher rate of repeat specimens and are more likely to have an adequate specimen within the first 9 days of life.\n\n### Final answer\nno"
+    },
+    {
+      "pubid": "19546588",
+      "gold": "no",
+      "pred": "no",
+      "generation": "### Reasoning\nIn hemodialysis patients, correction of CMA by oral NaHCO(3) supplementation did not result in a significant increase in the FSR of muscle protein or albumin. The lack of a positive effect of alkali therapy on protein synthesis may be due to the fact that dialysis patients are characterized by a complex disturbance of the hormonal control of protein metabolism, which is not corrected by alkali therapy.\n\n### Final answer\nno"
+    },
+    {
+      "pubid": "19923859",
+      "gold": "yes",
+      "pred": "yes",
+      "generation": "### Reasoning\nThese results suggest that T-cell deficiency may affect spatial learning ability in mice exposed to high concentrations of toluene.\n\n### Final answer\nyes"
+    },
+    {
+      "pubid": "18616781",
+      "gold": "yes",
+      "pred": "yes",
+      "generation": "### Reasoning\nThe results of this study suggest that there is a relationship between Hcy and vitiligo. Further studies are required to investigate the possible role of Hcy in the pathogenesis of vitiligo and to determine if lowering Hcy levels by vitamin therapy will have any effect on the treatment of vitiligo.\n\n### Final answer\nyes"
+    },
+    {
+      "pubid": "11833948",
+      "gold": "yes",
+      "pred": "no",
+      "generation": "### Reasoning\nDelay in transfer to a rehabilitation ward after fracture of the proximal femur is associated with a longer total hospital length of stay but does not appear to affect outcome in terms of discharge to a more dependent residence.\n\n### Final answer\nno"
+    },
+    {
+      "pubid": "27757987",
+      "gold": "no",
+      "pred": "no",
+      "generation": "### Reasoning\nThe treatment of amblyopia did not normalise subfoveal choroidal thickness in amblyopic children. The choroidal thickening might be a structural characteristic of the amblyopic eye that is not modified by the treatment of amblyopia.\n\n### Final answer\nno"
+    },
+    {
+      "pubid": "16772913",
+      "gold": "yes",
+      "pred": "yes",
+      "generation": "### Reasoning\nThe study results suggest that prefilled breast implants have a higher deflation rate than standard implants.\n\n### Final answer\nyes"
+    },
+    {
+      "pubid": "19575104",
+      "gold": "no",
+      "pred": "no",
+      "generation": "### Reasoning\nThe saying 'FB walk to the heart' is not true. The migration of FB depends on the characteristics of the FB, the patient and the anatomical area where the FB is located. The risk of migration of a FB should be assessed in each case.\n\n### Final answer\nno"
+    },
+    {
+      "pubid": "24449622",
+      "gold": "no",
+      "pred": "yes",
+      "generation": "### Reasoning\nEpicardial fat tissue thickness has no linear correlation with serum PON 1 level. However, serum PON 1 level was found to be lower in patients with epicardial fat tissue thickness \u22657 mm. Also hypertension and hypertriglyceridemia were found to be more prevalent in patients with epicardial fat tissue thickness \u22657 mm.\n\n### Final answer\nyes"
+    },
+    {
+      "pubid": "23761381",
+      "gold": "no",
+      "pred": "no",
+      "generation": "### Reasoning\nThe results suggest that the main cause of variation in LC-MS/MS testosterone assays is not the calibration process. Other factors such as matrix effects, internal standard selection, sample preparation and mass spectrometry conditions are likely to be more important.\n\n### Final answer\nno"
+    },
+    {
+      "pubid": "16971978",
+      "gold": "yes",
+      "pred": "yes",
+      "generation": "### Reasoning\nDiabetic patients have a higher prevalence of bifurcation and ostial lesions than nondiabetic patients. The presence of DM and greater age were found to be independent predictors for bifurcation and ostial lesions.\n\n### Final answer\nyes"
+    },
+    {
+      "pubid": "10375486",
+      "gold": "no",
+      "pred": "yes",
+      "generation": "### Reasoning\nThere is considerable variation in utilisation rates for CEA within the two regions. Need for surgery, as measured by stroke mortality and hospital admissions, does not explain this variation. Proximity to services is a significant predictor of utilisation. Need is not the only determinant of variation in utilisation of CEA.\n\n### Final answer\nyes"
+    },
+    {
+      "pubid": "15528969",
+      "gold": "yes",
+      "pred": "no",
+      "generation": "### Reasoning\nThe impact of expert breast pathology assessment on the management of DCIS is significant. The current practice of reviewing all DCIS cases by a breast pathologist may not be necessary.\n\n### Final answer\nno"
+    },
+    {
+      "pubid": "20736887",
+      "gold": "no",
+      "pred": "no",
+      "generation": "### Reasoning\nDecompressive surgery for spinal cord sarcoidosis accompanied with compressive cervical myelopathy may not improve the prognosis. High-dose steroid therapy without surgery may be the first-line treatment.\n\n### Final answer\nno"
+    },
+    {
+      "pubid": "22504515",
+      "gold": "no",
+      "pred": "no",
+      "generation": "### Reasoning\nEVLA of small saphenous varicosities is a safe and effective treatment modality with low recurrence rates. The site of endovenous access does not seem to influence the early outcomes.\n\n### Final answer\nno"
+    },
+    {
+      "pubid": "24073931",
+      "gold": "no",
+      "pred": "no",
+      "generation": "### Reasoning\nIn our study, we found no advantage in covering the resection margins after distal pancreatectomy. The morbidity rate was high in both groups. Further prospective, randomized trials are needed to evaluate the real impact of coverage of the resection margins.\n\n### Final answer\nno"
+    },
+    {
+      "pubid": "18472368",
+      "gold": "yes",
+      "pred": "yes",
+      "generation": "### Reasoning\nA longer NTDR is associated with a decreased FFBF rate in low-risk prostate cancer. The NTDR is not a significant predictor of FFBF in the intermediate-risk or high-risk group. Prospective trials are required to further define the impact of treatment breaks on outcome after RT for prostate cancer.\n\n### Final answer\nyes"
+    },
+    {
+      "pubid": "23992109",
+      "gold": "yes",
+      "pred": "yes",
+      "generation": "### Reasoning\nUrinary NAG, urinary alpha 1-microglobulin, albuminuria are useful and sensitive markers of tubulointerstitial lesions of the SK. The urinary biomarkers assessment is a non-invasive approach to tubular lesions of the SK.\n\n### Final answer\nyes"
+    },
+    {
+      "pubid": "21164063",
+      "gold": "no",
+      "pred": "no",
+      "generation": "### Reasoning\nThe ideal time for discontinuation of fondaparinux before surgery is unknown. Current evidence suggests that fondaparinux sodium may not be ideal for perioperative bridge therapy.\n\n### Final answer\nno"
+    },
+    {
+      "pubid": "15919266",
+      "gold": "no",
+      "pred": "no",
+      "generation": "### Reasoning\nThe addition of adjuvant radiotherapy to surgery did not improve disease-specific survival or disease-free survival in patients with stage III thymoma. The role of adjuvant radiotherapy in this group remains unclear.\n\n### Final answer\nno"
+    },
+    {
+      "pubid": "23495128",
+      "gold": "yes",
+      "pred": "yes",
+      "generation": "### Reasoning\nThe findings suggest that colour could be used as a pain descriptor by some patients with OA, but further research is required to establish whether it is a feasible and valid method of pain communication.\n\n### Final answer\nyes"
+    },
+    {
+      "pubid": "15488260",
+      "gold": "yes",
+      "pred": "yes",
+      "generation": "### Reasoning\nThe type of remission is an important predictive factor of relapse. The existence of partial remission is a risk factor for relapse.\n\n### Final answer\nyes"
+    },
+    {
+      "pubid": "21789019",
+      "gold": "no",
+      "pred": "no",
+      "generation": "### Reasoning\nThe results of the study suggest that older cancer patients have similar needs to younger patients, with the exception of some issues such as the need for intimacy and support. However, the study has limitations, and further research is needed to investigate the needs of older cancer patients.\n\n### Final answer\nno"
+    },
+    {
+      "pubid": "14692023",
+      "gold": "yes",
+      "pred": "yes",
+      "generation": "### Reasoning\nThe study suggests that survival after breast cancer recurrence has improved over time. This improvement may be a result of improvements in systemic therapy for breast cancer.\n\n### Final answer\nyes"
+    },
+    {
+      "pubid": "16266387",
+      "gold": "yes",
+      "pred": "yes",
+      "generation": "### Reasoning\nFast food consumption, particularly hamburger and takeaway consumption, is independently associated with asthma symptoms. This may be through a direct effect of the food on asthma symptoms or alternatively through a shared exposure.\n\n### Final answer\nyes"
+    },
+    {
+      "pubid": "19481382",
+      "gold": "no",
+      "pred": "yes",
+      "generation": "### Reasoning\nThe ADAM questionnaire is a useful tool for the screening of PADAM, but its specificity is low. Further studies are needed to determine the clinical significance of this disorder.\n\n### Final answer\nyes"
+    },
+    {
+      "pubid": "25699562",
+      "gold": "yes",
+      "pred": "yes",
+      "generation": "### Reasoning\nThe TLI, assessed in late childhood, is predictive of suicidal behavior from preadolescence to young adulthood.\n\n### Final answer\nyes"
+    },
+    {
+      "pubid": "17682349",
+      "gold": "yes",
+      "pred": "yes",
+      "generation": "### Reasoning\nAfrican American women who are single, experiencing symptoms alone, and not advised to seek help may be at risk for longer delays in seeking medical care. Future research should examine the reasons why women who received advice to seek help had shorter delays compared to women who were not advised to call 911.\n\n### Final answer\nyes"
+    },
+    {
+      "pubid": "20971618",
+      "gold": "maybe",
+      "pred": "yes",
+      "generation": "### Reasoning\nThe prevalence of IC in children with AD was significantly higher than that in non-AD children. However, the prevalence of MC and HI was not significantly higher in AD children than in non-AD children. These results suggest that AD is a risk factor for IC, but not for MC or HI.\n\n### Final answer\nyes"
+    },
+    {
+      "pubid": "21864397",
+      "gold": "yes",
+      "pred": "yes",
+      "generation": "### Reasoning\nCombined modality treatment could improve the survival of NPC patients with lung metastasis alone. However, the benefit of combined therapy might be confined to the patients with DFI>1 year.\n\n### Final answer\nyes"
+    },
+    {
+      "pubid": "26601554",
+      "gold": "yes",
+      "pred": "yes",
+      "generation": "### Reasoning\nThe results of this study suggest that viral infections may have a role in the pathogenesis of BPPV.\n\n### Final answer\nyes"
+    },
+    {
+      "pubid": "22522271",
+      "gold": "no",
+      "pred": "no",
+      "generation": "### Reasoning\nLate-night salivary cortisol is a poor screening test for possible cortisol excess in obese patients with T2DM. In this population, 24hr UFC is a better test than either late-night salivary cortisol or 1mg DST.\n\n### Final answer\nno"
+    },
+    {
+      "pubid": "7547656",
+      "gold": "no",
+      "pred": "no",
+      "generation": "### Reasoning\nIntravenous infusion of epinephrine at concentrations of 1:200,000, 1:400,000, and 1:800,000 does not impair uterine blood flow in the near-term pregnant ewe. However, a bolus of epinephrine 15 micrograms significantly decreased uterine blood flow.\n\n### Final answer\nno"
+    },
+    {
+      "pubid": "9603166",
+      "gold": "no",
+      "pred": "no",
+      "generation": "### Reasoning\nThe current reluctance of most U.S. transplant centers to consider transplantation in HIV-infected patients is understandable. However, the potential benefits of transplantation for this group of patients, together with the advances in medical management of HIV infection, suggest that a more open-minded approach is warranted.\n\n### Final answer\nno"
+    },
+    {
+      "pubid": "24298614",
+      "gold": "yes",
+      "pred": "no",
+      "generation": "### Reasoning\nThe seventh staging system is not suitable for biological predictor in early gastric cancer.\n\n### Final answer\nno"
+    },
+    {
+      "pubid": "21849531",
+      "gold": "no",
+      "pred": "no",
+      "generation": "### Reasoning\nGH replacement therapy does not reduce SMR for all-cause and CVD mortality in GHD adults. The observed increase in CVD mortality in women could not be explained by age, sex, or comorbidity. Further research is needed to elucidate the cause of this increased risk.\n\n### Final answer\nno"
+    },
+    {
+      "pubid": "19854401",
+      "gold": "no",
+      "pred": "no",
+      "generation": "### Reasoning\nThere is no consensus among breast surgeons regarding acceptable margins for breast-conserving surgery. A large variation in clinical practices was found. A need for a national trial to determine the optimal margin for breast-conserving surgery was identified.\n\n### Final answer\nno"
+    },
+    {
+      "pubid": "22237146",
+      "gold": "yes",
+      "pred": "yes",
+      "generation": "### Reasoning\nEGFR mutation status in serum samples is consistent with that in tumor samples. However, further studies are needed to investigate the clinical utility of EGFR mutation status in serum samples.\n\n### Final answer\nyes"
+    },
+    {
+      "pubid": "25793749",
+      "gold": "maybe",
+      "pred": "yes",
+      "generation": "### Reasoning\nWeb-based and clinic samples of gay men living with HIV differ in terms of self-reported psychological symptoms, with Web-based samples reporting higher levels. However, they did not differ in terms of physical symptoms. This may be due to the lower proportion of Web-based participants being on ART. The findings suggest that Web-based samples may be more appropriate for studies examining psychological burden, but not physical burden, in this population.\n\n### Final answer\nyes"
+    },
+    {
+      "pubid": "15095519",
+      "gold": "no",
+      "pred": "no",
+      "generation": "### Reasoning\nAlthough there were no significant differences in carbohydrate recommendations, there were differences in dietary supplement recommendations between RNs and RDs. Further research is needed to determine if these differences are clinically significant.\n\n### Final answer\nno"
+    },
+    {
+      "pubid": "18284441",
+      "gold": "maybe",
+      "pred": "yes",
+      "generation": "### Reasoning\nc-kit expression was observed in the majority of HCC arising in the background of chronic HBV infection. c-kit overexpression may be a useful marker for the diagnosis of HCC in this setting.\n\n### Final answer\nyes"
+    },
+    {
+      "pubid": "10173769",
+      "gold": "yes",
+      "pred": "no",
+      "generation": "### Reasoning\nThe Barthel index is only one of a number of measures that should be used to assess the outcome of stroke. It is particularly poor at assessing the psychological and social aspects of quality of life.\n\n### Final answer\nno"
+    },
+    {
+      "pubid": "20354380",
+      "gold": "yes",
+      "pred": "yes",
+      "generation": "### Reasoning\nWomen residents are less likely than men to plan to have children during residency. Threats to career explain much of the gender variance.\n\n### Final answer\nyes"
+    },
+    {
+      "pubid": "9616411",
+      "gold": "yes",
+      "pred": "yes",
+      "generation": "### Reasoning\nThe results suggest that GP hospitals may reduce the utilisation of general hospital beds, particularly for diagnoses that are commonly treated or cared for in GP hospitals.\n\n### Final answer\nyes"
+    },
+    {
+      "pubid": "12484580",
+      "gold": "yes",
+      "pred": "yes",
+      "generation": "### Reasoning\nA written information sheet is acceptable to patients and improves recall of the consent interview.\n\n### Final answer\nyes"
+    },
+    {
+      "pubid": "7664228",
+      "gold": "no",
+      "pred": "no",
+      "generation": "### Reasoning\nThe study did not show a significant association between decreasing lengths of stay and either readmission rates or mean number of physician visits within 30 days after discharge.\n\n### Final answer\nno"
+    },
+    {
+      "pubid": "22233470",
+      "gold": "no",
+      "pred": "no",
+      "generation": "### Reasoning\nThe distribution of health care benefits in Kenya does not meet the principles of universal coverage. The private-for-profit sector is the main cause of the pro-rich distribution of health care benefits. The findings suggest that the Kenyan health system needs to adopt policies that will ensure that health care benefits are distributed on the basis of need for care and not on ability to pay.\n\n### Final answer\nno"
+    },
+    {
+      "pubid": "17971187",
+      "gold": "no",
+      "pred": "no",
+      "generation": "### Reasoning\nFamily history is not a reliable indicator to choose the school children to be screened.\n\n### Final answer\nno"
+    },
+    {
+      "pubid": "27394685",
+      "gold": "no",
+      "pred": "no",
+      "generation": "### Reasoning\nThere is no correlation between glenoid and humeral bone defects. Therefore, the treatment of the humeral and glenoid defect should be performed independently.\n\n### Final answer\nno"
+    },
+    {
+      "pubid": "25079920",
+      "gold": "maybe",
+      "pred": "no",
+      "generation": "### Reasoning\nOverall, parents recalled little of the information given to them about their child's weight status. This is likely to have reduced the impact of the feedback session. Improvements in the content and delivery of feedback sessions are required.\n\n### Final answer\nno"
+    },
+    {
+      "pubid": "17355582",
+      "gold": "yes",
+      "pred": "yes",
+      "generation": "### Reasoning\nThe results support the validity of process of care measures as predictors of health-related quality of life outcomes for patients with chronic illness.\n\n### Final answer\nyes"
+    },
+    {
+      "pubid": "20736672",
+      "gold": "maybe",
+      "pred": "yes",
+      "generation": "### Reasoning\nPerspective-taking is a promising technique for improving patient satisfaction in medical encounters. Its effect may be more pronounced for students who are naturally less empathic.\n\n### Final answer\nyes"
+    },
+    {
+      "pubid": "12419743",
+      "gold": "yes",
+      "pred": "no",
+      "generation": "### Reasoning\nThe results of this trial suggest that single-agent mitoxantrone is as effective as combination chemotherapy as first-line treatment in high-risk metastatic breast cancer patients.\n\n### Final answer\nno"
+    },
+    {
+      "pubid": "10973547",
+      "gold": "no",
+      "pred": "maybe",
+      "generation": "### Reasoning\nPatients with WD are at increased risk for a decrease of platelet counts during and after surgery. Nevertheless, the risk for bleeding complications seems to be low and comparable to the risk for patients without WD. Therefore, we conclude that the perioperative management of patients with WD does not differ from the management of patients without WD.\n\n### Final answer\nmaybe"
+    },
+    {
+      "pubid": "25499207",
+      "gold": "yes",
+      "pred": "yes",
+      "generation": "### Reasoning\nThe results of this study suggest that neck pain is associated with worse physical HRQoL 6 months later. In addition, worsening neck pain and persistent neck pain are associated with worse physical HRQoL.\n\n### Final answer\nyes"
+    },
+    {
+      "pubid": "26163474",
+      "gold": "yes",
+      "pred": "yes",
+      "generation": "### Reasoning\nSublingual varices are associated with hypertension. Further studies are needed to elucidate the pathogenesis of sublingual varices.\n\n### Final answer\nyes"
+    },
+    {
+      "pubid": "14968373",
+      "gold": "yes",
+      "pred": "no",
+      "generation": "### Reasoning\nCranial CT is not accurate enough to predict the level of CSF obstruction in TBM. Therefore, air-encephalography remains the method of choice for this purpose.\n\n### Final answer\nno"
+    },
+    {
+      "pubid": "24698298",
+      "gold": "no",
+      "pred": "no",
+      "generation": "### Reasoning\nThe results of this study suggest that subcutaneous infiltration with local anesthesia is not necessary for MRa of the shoulder.\n\n### Final answer\nno"
+    },
+    {
+      "pubid": "24481006",
+      "gold": "yes",
+      "pred": "yes",
+      "generation": "### Reasoning\nCBCT has a higher sensitivity than bitewings for detecting cavitation. Therefore, cavitation should be reported in CBCT examinations.\n\n### Final answer\nyes"
+    },
+    {
+      "pubid": "17032327",
+      "gold": "no",
+      "pred": "no",
+      "generation": "### Reasoning\nColorectal trainees are able to achieve the same quality of mesorectal excision as consultants when supervised. This has important implications for training in colorectal surgery.\n\n### Final answer\nno"
+    },
+    {
+      "pubid": "8916748",
+      "gold": "yes",
+      "pred": "yes",
+      "generation": "### Reasoning\nThe association of socioeconomic status with mortality declined after retirement. A non-work based measure of socioeconomic status was a better predictor of mortality after retirement. The absolute difference in death rates between the lowest and highest employment grades increased with age.\n\n### Final answer\nyes"
+    },
+    {
+      "pubid": "25756710",
+      "gold": "yes",
+      "pred": "yes",
+      "generation": "### Reasoning\nSTANDING is a simple, accurate and reliable tool to assess patients with vertigo in the ED. It can be easily taught to EPs with minimal training.\n\n### Final answer\nyes"
+    },
+    {
+      "pubid": "23916653",
+      "gold": "yes",
+      "pred": "yes",
+      "generation": "### Reasoning\nOur results suggest that OM is a frequent cause of unsteadiness, especially in association with neurodegenerative disorders. However, because of its low specificity, its diagnosis should be confirmed by electromyography.\n\n### Final answer\nyes"
+    },
+    {
+      "pubid": "12790890",
+      "gold": "maybe",
+      "pred": "no",
+      "generation": "### Reasoning\nThese results suggest that apoptosis may not be the main mechanism of neuronal death in MTS. However, it is possible that apoptosis is involved in the process of gliosis.\n\n### Final answer\nno"
+    },
+    {
+      "pubid": "20605051",
+      "gold": "yes",
+      "pred": "yes",
+      "generation": "### Reasoning\nCase-mix based reimbursement stimulates hospitals to establish care programmes by the use of process-oriented performance measures. However, the implementation of care programmes is not (yet) accompanied by a change in focus from function to process.\n\n### Final answer\nyes"
+    },
+    {
+      "pubid": "12090319",
+      "gold": "no",
+      "pred": "no",
+      "generation": "### Reasoning\nIn our experience, routine pelvic CT is not required in the evaluation of patients with renal tumour. However, if there is a clinical suspicion of pelvic disease, then pelvic CT is indicated.\n\n### Final answer\nno"
+    },
+    {
+      "pubid": "26965932",
+      "gold": "yes",
+      "pred": "yes",
+      "generation": "### Reasoning\nIn HBR patients, E-ZES implantation followed by 30-day DAPT was associated with lower ischemic events and comparable bleeding complications compared with BMS.\n\n### Final answer\nyes"
+    },
+    {
+      "pubid": "21194998",
+      "gold": "no",
+      "pred": "no",
+      "generation": "### Reasoning\nIn this matched cohort study we did not find a difference in postoperative opioid consumption between MAS and conventional surgery in neonates. This may have a positive impact on morbidity.\n\n### Final answer\nno"
+    },
+    {
+      "pubid": "24625433",
+      "gold": "no",
+      "pred": "no",
+      "generation": "### Reasoning\nIn this study, HFNC were not demonstrably noisier than BCPAP at the EAM. However, because of the trend to increasing noise with increasing HFNC gas flows, further studies are required to determine whether HFNC exceed recommended noise levels at higher gas flows.\n\n### Final answer\nno"
+    },
+    {
+      "pubid": "28196511",
+      "gold": "no",
+      "pred": "no",
+      "generation": "### Reasoning\nThe implementation of the new WHO recommendations will lead to an increased incidence of ART-related adverse effects, especially in SSA. However, the region is not yet ready to cope with such a challenging issue. Therefore, we strongly recommend that the WHO should take into consideration the specificities of SSA and should provide financial and technical support to the countries of the region to prepare an adequate response plan.\n\n### Final answer\nno"
+    },
+    {
+      "pubid": "24591144",
+      "gold": "maybe",
+      "pred": "yes",
+      "generation": "### Reasoning\nElderly patients with OPSCC may benefit from aggressive treatment. Prospective trials are needed to further elucidate the optimal treatment strategy for this population.\n\n### Final answer\nyes"
+    },
+    {
+      "pubid": "21431987",
+      "gold": "no",
+      "pred": "no",
+      "generation": "### Reasoning\nThe systematic use of PET/CT does not improve the accuracy of preoperative staging in patients with LMCRC. In this selected population, the impact on the therapeutic strategy is low.\n\n### Final answer\nno"
+    },
+    {
+      "pubid": "18928979",
+      "gold": "yes",
+      "pred": "yes",
+      "generation": "### Reasoning\nMyometrial electrical activity is a promising tool to identify patients in preterm labor. Combined with CL or fFN, it may improve prediction of PTD.\n\n### Final answer\nyes"
+    },
+    {
+      "pubid": "25752725",
+      "gold": "yes",
+      "pred": "yes",
+      "generation": "### Reasoning\nHigh-IQ schizophrenia patients form a clinically distinct subgroup, with a different symptom profile and better outcome than typical schizophrenia patients. This group may warrant further investigation as a potential schizophrenia subtype.\n\n### Final answer\nyes"
+    },
+    {
+      "pubid": "24476003",
+      "gold": "no",
+      "pred": "no",
+      "generation": "### Reasoning\nNasogastric decompression after LSG cannot be recommended as a prophylactic procedure in order to avoid leaks' occurrence. Further studies are needed to investigate the role of gastric decompression in other complications' prevention.\n\n### Final answer\nno"
+    },
+    {
+      "pubid": "10922093",
+      "gold": "yes",
+      "pred": "yes",
+      "generation": "### Reasoning\nPatients referred through an open access system are less likely to receive adequate information to help them identify the procedure and understand the nature of the procedure. This may have a negative impact on subsequent patient-physician communication and patient satisfaction.\n\n### Final answer\nyes"
+    },
+    {
+      "pubid": "20602101",
+      "gold": "no",
+      "pred": "no",
+      "generation": "### Reasoning\nHypoalbuminemia is not an independent prognostic factor in patients with gastric cancer. Its prognostic value is probably mediated through its association with an elevated CRP level.\n\n### Final answer\nno"
+    },
+    {
+      "pubid": "18065862",
+      "gold": "yes",
+      "pred": "yes",
+      "generation": "### Reasoning\nA history of pain, intensity and duration of pain, intensity of preoperative pain, and depression are predictive factors for the intensity of postoperative pain.\n\n### Final answer\nyes"
+    },
+    {
+      "pubid": "20629769",
+      "gold": "yes",
+      "pred": "yes",
+      "generation": "### Reasoning\nPrimary angioplasty is an acceptable alternative to thrombolysis, provided that patients are fully informed of the advantages and disadvantages of each treatment.\n\n### Final answer\nyes"
+    },
+    {
+      "pubid": "23149821",
+      "gold": "maybe",
+      "pred": "yes",
+      "generation": "### Reasoning\nThe prevalence of SMI detected by myocardial SPECT in HIV-infected patients with no clinical symptoms of coronary artery disease was 9.6 %. However, in men older than 52 years with at least two other CRFs, the prevalence of SMI was 19.2 %. Therefore, we believe that HIV-infected patients with no clinical symptoms of coronary artery disease should be screened for SMI using myocardial SPECT only if they belong to the high-risk subgroup defined by the above criteria.\n\n### Final answer\nyes"
+    },
+    {
+      "pubid": "11483547",
+      "gold": "no",
+      "pred": "no",
+      "generation": "### Reasoning\nThe aggressive use of polyvalent antivenin in patients with severe rattlesnake bites was associated with a low incidence of serious acute side effects. We found no evidence to support withholding antivenin in patients with severe bites.\n\n### Final answer\nno"
+    },
+    {
+      "pubid": "15774570",
+      "gold": "no",
+      "pred": "no",
+      "generation": "### Reasoning\nThe results suggest that the use of private health care may not reduce demand on the NHS. In addition, there is evidence that the private sector may be more accessible to patients from more affluent areas.\n\n### Final answer\nno"
+    },
+    {
+      "pubid": "18319270",
+      "gold": "no",
+      "pred": "no",
+      "generation": "### Reasoning\nThe incidence of CPM is not significantly different between IVF/ICSI and control pregnancies. The increased incidence of fetal chromosomal anomalies in IVF/ICSI pregnancies is not explained by CPM.\n\n### Final answer\nno"
+    },
+    {
+      "pubid": "26209118",
+      "gold": "no",
+      "pred": "no",
+      "generation": "### Reasoning\nUnenhanced T1-W fat-saturated images are not useful for the differentiation between bone infarct and acute osteomyelitis in children with SCD.\n\n### Final answer\nno"
+    },
+    {
+      "pubid": "11862129",
+      "gold": "no",
+      "pred": "no",
+      "generation": "### Reasoning\nClinical variables assessed in relation to Albuterol aerosol treatments do not accurately identify children with pathologic radiographs during their initial episode of wheezing.\n\n### Final answer\nno"
+    },
+    {
+      "pubid": "23455575",
+      "gold": "no",
+      "pred": "no",
+      "generation": "### Reasoning\nThe term \"globulomaxillary cyst\" is no longer appropriate. The lesions should be assigned to the corresponding entity according to clinical, radiological and histological findings. The term \"lateral periodontal cyst\" is proposed for the cystic variant of this entity.\n\n### Final answer\nno"
+    },
+    {
+      "pubid": "21848798",
+      "gold": "yes",
+      "pred": "yes",
+      "generation": "### Reasoning\nGolytely was associated with a higher ADR than MiraLAX. However, the difference was not statistically significant. A larger RCT is required to confirm this finding.\n\n### Final answer\nyes"
+    },
+    {
+      "pubid": "25103647",
+      "gold": "maybe",
+      "pred": "no",
+      "generation": "### Reasoning\nLow-income vision care programs in Canada are inadequate to improve utilization of eye care services by low-income individuals.\n\n### Final answer\nno"
+    },
+    {
+      "pubid": "24359102",
+      "gold": "yes",
+      "pred": "yes",
+      "generation": "### Reasoning\nThe prognosis for patients with occupational allergic contact dermatitis is poor, regardless of the omnipresence of the allergen. However, improvement is more frequent in patients who have changed jobs.\n\n### Final answer\nyes"
+    },
+    {
+      "pubid": "18802997",
+      "gold": "maybe",
+      "pred": "yes",
+      "generation": "### Reasoning\nA positive calprotectin test is a useful and easily available marker to predict clinical relapse in UC patients. In CD patients, the predictive value of calprotectin is limited to colonic disease.\n\n### Final answer\nyes"
+    },
+    {
+      "pubid": "26304701",
+      "gold": "yes",
+      "pred": "yes",
+      "generation": "### Reasoning\nNurse-led preoperative education is effective in reducing anxiety and postoperative chest infection in patients undergoing cardiac surgery.\n\n### Final answer\nyes"
+    },
+    {
+      "pubid": "27549226",
+      "gold": "yes",
+      "pred": "yes",
+      "generation": "### Reasoning\nThe study suggests that MPH programs can contribute to health system strengthening in low- and middle-income countries. However, the extent to which graduates are able to have an impact is influenced by the context in which they work.\n\n### Final answer\nyes"
+    },
+    {
+      "pubid": "24799031",
+      "gold": "no",
+      "pred": "no",
+      "generation": "### Reasoning\nDWI is not a significant indicator of the development of vascularization in hypovascular HHLs.\n\n### Final answer\nno"
+    },
+    {
+      "pubid": "25043083",
+      "gold": "yes",
+      "pred": "yes",
+      "generation": "### Reasoning\nThe results of the present study suggested that steep PTS was associated with the failure of ACLR. Prospective, controlled, and long-term follow-up studies are needed to confirm the findings.\n\n### Final answer\nyes"
+    },
+    {
+      "pubid": "26516021",
+      "gold": "yes",
+      "pred": "yes",
+      "generation": "### Reasoning\nEBP doctors achieved significantly better patient outcomes than their previous performance and SP doctors. We conclude that EBP can improve patient outcomes.\n\n### Final answer\nyes"
+    },
+    {
+      "pubid": "23736032",
+      "gold": "yes",
+      "pred": "yes",
+      "generation": "### Reasoning\nThe majority of MDT decisions were concordant with subsequent patient management. A small proportion of decisions were discordant, but most of these were justifiable.\n\n### Final answer\nyes"
+    },
+    {
+      "pubid": "15053041",
+      "gold": "no",
+      "pred": "no",
+      "generation": "### Reasoning\nThe results suggest that the acute changes in HR caused by isoproterenol do not affect the aortic stiffness in patients with hypertension.\n\n### Final answer\nno"
+    },
+    {
+      "pubid": "9465206",
+      "gold": "yes",
+      "pred": "no",
+      "generation": "### Reasoning\nIn our experience, MRI is not sufficient to substitute for diagnostic arthroscopy in the detection and characterization of occult post-traumatic osteochondral injuries, especially when the mechanism of injury is a sprain. However, in selected cases, such as a simple bruise, MRI may be sufficient to establish the diagnosis and to rule out associated meniscal and ligament damage.\n\n### Final answer\nno"
+    },
+    {
+      "pubid": "19593710",
+      "gold": "yes",
+      "pred": "no",
+      "generation": "### Reasoning\nThe results of the present study suggest that the introduction of ESC into the vehicle fleet will not result in widespread behavioral adaptation. However, the results also indicate that there is a need for public education and awareness campaigns to ensure that drivers are aware of the benefits of ESC and that they understand how to use it properly.\n\n### Final answer\nno"
+    },
+    {
+      "pubid": "8521557",
+      "gold": "no",
+      "pred": "yes",
+      "generation": "### Reasoning\nThe insertion/deletion polymorphism of the ACE gene is not associated with CHD or levels of blood pressure, lipids, or PAI-1 activity in nondiabetic subjects. However, the deletion/deletion genotype is associated with insulin resistance in NIDDM subjects and with lower levels of des 31,32 proinsulin in non-insulin-treated subjects. This suggests that the deletion/deletion genotype may be a marker for insulin resistance in white populations.\n\n### Final answer\nyes"
+    },
+    {
+      "pubid": "24340838",
+      "gold": "yes",
+      "pred": "yes",
+      "generation": "### Reasoning\nMost athletes with ventricular arrhythmias during an exercise test have a resolution of the arrhythmias over time. This improvement may be related to a reduction in the intensity of physical activity.\n\n### Final answer\nyes"
+    },
+    {
+      "pubid": "24751724",
+      "gold": "yes",
+      "pred": "yes",
+      "generation": "### Reasoning\nDespite improvements in PoD, gaps remain across the geographical groups. Further research is required to understand the reasons behind these differences.\n\n### Final answer\nyes"
+    },
+    {
+      "pubid": "15208005",
+      "gold": "yes",
+      "pred": "yes",
+      "generation": "### Reasoning\nThe Omega-3 Index is a promising new risk factor for CHD mortality, especially SCD. A simple, inexpensive, and accurate test is available to determine the Omega-3 Index. A target Omega-3 Index of>or = 8% should be established, and strategies to achieve this level in persons at high risk for CHD mortality should be developed.\n\n### Final answer\nyes"
+    },
+    {
+      "pubid": "16713745",
+      "gold": "yes",
+      "pred": "yes",
+      "generation": "### Reasoning\nInterleukin-8 is a promising marker to predict the presence of pancreatic diseases. However, it is not specific enough to distinguish chronic pancreatitis from pancreatic cancer.\n\n### Final answer\nyes"
+    },
+    {
+      "pubid": "24669960",
+      "gold": "no",
+      "pred": "no",
+      "generation": "### Reasoning\nThe sex of acute stroke patients does not influence the effectiveness of IV rt-PA.\n\n### Final answer\nno"
+    },
+    {
+      "pubid": "8738894",
+      "gold": "no",
+      "pred": "yes",
+      "generation": "### Reasoning\nThe results suggest that diabetes mellitus may be a health effect of occupational arsenic exposure. However, the study is based on death certificates and the exposure assessment was not specific. A more detailed study is needed to confirm the findings.\n\n### Final answer\nyes"
+    },
+    {
+      "pubid": "24671913",
+      "gold": "yes",
+      "pred": "yes",
+      "generation": "### Reasoning\nSxS is an independent predictor of no-reflow, lower left ventricular ejection fraction, re-infarction and mortality during hospitalisation in patients with STEMI who underwent pPCI.\n\n### Final answer\nyes"
+    },
+    {
+      "pubid": "22540518",
+      "gold": "yes",
+      "pred": "yes",
+      "generation": "### Reasoning\nThe results of this study show that micro-CT is a reliable technique to assess bone density and the microstructure of the maxillary alveolar bone.\n\n### Final answer\nyes"
+    },
+    {
+      "pubid": "16538201",
+      "gold": "maybe",
+      "pred": "yes",
+      "generation": "### Reasoning\nThe use of hydrophilic guidewires significantly increases the technical success rate of PTA of SFA occlusions and iliac and SFA stenoses.\n\n### Final answer\nyes"
+    },
+    {
+      "pubid": "17054994",
+      "gold": "no",
+      "pred": "no",
+      "generation": "### Reasoning\nIn patients with multinodular goiter, the yield of intraoperative FS is low, and it does not alter the management of patients.\n\n### Final answer\nno"
+    },
+    {
+      "pubid": "26923375",
+      "gold": "yes",
+      "pred": "yes",
+      "generation": "### Reasoning\nIn patients with compensated hepatic cirrhosis, a simple and accurate non-invasive method based on SPI is available to predict the presence or absence of esophageal varices. This method may be useful for screening purposes.\n\n### Final answer\nyes"
+    },
+    {
+      "pubid": "21689015",
+      "gold": "yes",
+      "pred": "yes",
+      "generation": "### Reasoning\nThe results of this case study suggest that the presence of a therapy dog may have a positive effect on the behavior of children with ASD. This effect may be particularly important during therapeutic sessions, when the child's ability to interact with the therapist is crucial for the success of the intervention.\n\n### Final answer\nyes"
+    },
+    {
+      "pubid": "10834864",
+      "gold": "no",
+      "pred": "no",
+      "generation": "### Reasoning\nThe presence of aPL is not a significant risk factor for the development of AVN in SLE.\n\n### Final answer\nno"
+    },
+    {
+      "pubid": "25521278",
+      "gold": "yes",
+      "pred": "yes",
+      "generation": "### Reasoning\nA tendency to plate clear is associated with higher BMI in a US population. This association may be mediated by its association with other behaviors such as emotional eating and sedentary behavior. Future research should examine whether interventions to reduce plate clearing might reduce weight gain.\n\n### Final answer\nyes"
+    },
+    {
+      "pubid": "23422012",
+      "gold": "no",
+      "pred": "yes",
+      "generation": "### Reasoning\nVancomycin MIC creep was observed in this study. However, the prevalence of MRSA with vancomycin MIC\u2009>\u20092 mg/L was low. The reasons for this phenomenon are unknown and further studies are needed to elucidate the factors responsible for this trend.\n\n### Final answer\nyes"
+    },
+    {
+      "pubid": "25604390",
+      "gold": "yes",
+      "pred": "yes",
+      "generation": "### Reasoning\nLoss of DKK3 expression is frequent in gastric cancer and is associated with advanced clinicopathological features and poor prognosis. DKK3 may be a useful prognostic marker and complementary diagnostic tool for preoperative staging of clinically node-negative AGC.\n\n### Final answer\nyes"
+    },
+    {
+      "pubid": "14627582",
+      "gold": "no",
+      "pred": "yes",
+      "generation": "### Reasoning\nDouble reading of barium enemas increases the number of positive results and may alter clinical management. However, the decrease in specificity and the lack of improvement in detection of adenocarcinomas may make this technique less desirable than other screening methods.\n\n### Final answer\nyes"
+    },
+    {
+      "pubid": "18570208",
+      "gold": "yes",
+      "pred": "yes",
+      "generation": "### Reasoning\nSevere macrosomia is associated with a discrepancy between the expected and the measured fetal size at the time of NT screening. This finding may be useful in the counseling of patients with a fetus at increased risk of severe macrosomia.\n\n### Final answer\nyes"
+    },
+    {
+      "pubid": "23448747",
+      "gold": "yes",
+      "pred": "yes",
+      "generation": "### Reasoning\nOlder adults with a history of cancer fall at a higher rate than those without a history of cancer. Future research should examine the role of cancer-related factors on falls.\n\n### Final answer\nyes"
+    },
+    {
+      "pubid": "16147837",
+      "gold": "yes",
+      "pred": "yes",
+      "generation": "### Reasoning\nGrandmultiparity is an independent risk factor for adverse perinatal outcomes.\n\n### Final answer\nyes"
+    },
+    {
+      "pubid": "24495711",
+      "gold": "yes",
+      "pred": "no",
+      "generation": "### Reasoning\nOur findings suggest that implementation of pharmacy-based OTC syringe sales may be associated with decreased reported crime rates. Future research should examine potential mechanisms linking OTC syringe sales and crime.\n\n### Final answer\nno"
+    },
+    {
+      "pubid": "24577079",
+      "gold": "no",
+      "pred": "no",
+      "generation": "### Reasoning\nTraining older adults to use effective encoding strategies may not be sufficient to overcome age-related deficits in WM. However, the training may have improved other aspects of cognitive functioning that were not assessed in this experiment.\n\n### Final answer\nno"
+    },
+    {
+      "pubid": "9582182",
+      "gold": "yes",
+      "pred": "no",
+      "generation": "### Reasoning\nThe SCL 90-R Obsessive-Compulsive subscale is not a valid cognitive marker in this patient population. It is more likely to be a valid measure of subjective symptoms and psychological distress.\n\n### Final answer\nno"
+    },
+    {
+      "pubid": "12094116",
+      "gold": "yes",
+      "pred": "no",
+      "generation": "### Reasoning\nThe results suggest that muscle power is not a significant determinant of straight sprinting speed but may be important for speed while changing direction. The findings also suggest that coaches should consider the importance of reactive strength in the development of speed while changing direction.\n\n### Final answer\nno"
+    },
+    {
+      "pubid": "19430778",
+      "gold": "yes",
+      "pred": "yes",
+      "generation": "### Reasoning\nDisc protrusion with HIZ is a significant MR image finding for the diagnosis of a painful disc. However, a normal or bulging disc with HIZ was not associated with reproduction of pain. Therefore, MR image findings should be interpreted in the context of clinical correlation.\n\n### Final answer\nyes"
+    },
+    {
+      "pubid": "12848629",
+      "gold": "yes",
+      "pred": "yes",
+      "generation": "### Reasoning\nA 9-month treatment is sufficient in tuberculous enterocolitis.\n\n### Final answer\nyes"
+    },
+    {
+      "pubid": "23568387",
+      "gold": "no",
+      "pred": "no",
+      "generation": "### Reasoning\nBicompartmental knee arthroplasty is not more favourable than TKA in the recovery of muscle strength, position sense, and physical performance.\n\n### Final answer\nno"
+    },
+    {
+      "pubid": "25675614",
+      "gold": "yes",
+      "pred": "yes",
+      "generation": "### Reasoning\nThe results of the present study suggest that gingival crevicular blood can be used as an alternative method for determining blood glucose levels.\n\n### Final answer\nyes"
+    },
+    {
+      "pubid": "26864326",
+      "gold": "yes",
+      "pred": "no",
+      "generation": "### Reasoning\nTriage nurses were no better than GAPS at predicting admission, but when they were certain, GAPS' performance significantly improved. We conclude that GAPS is a better predictor of admission than nurses, but when nurses are certain, GAPS' performance significantly improves.\n\n### Final answer\nno"
+    },
+    {
+      "pubid": "20850631",
+      "gold": "yes",
+      "pred": "yes",
+      "generation": "### Reasoning\nPelvic US is a useful and easy method to diagnose megarectum and fecal load in constipated children. It is also a useful follow-up method to evaluate the response to treatment.\n\n### Final answer\nyes"
+    },
+    {
+      "pubid": "27642458",
+      "gold": "no",
+      "pred": "yes",
+      "generation": "### Reasoning\nThe polio vaccination coverage was not significantly affected by the boycott. However, the proportion of children who were not vaccinated due to parent's refusal significantly increased from 6% in November 2014 to 12% in August 2015. The Catholic Church should be involved in future polio vaccination campaigns to ensure high coverage.\n\n### Final answer\nyes"
+    },
+    {
+      "pubid": "21252642",
+      "gold": "no",
+      "pred": "no",
+      "generation": "### Reasoning\nAlthough patient satisfaction with information regarding clinical trials significantly improved after targeted educational interventions, there was no increase in subsequent enrollment in clinical trials. Patients who indicated an inclination to participate in clinical trials tended to have greater satisfaction with the information they received.\n\n### Final answer\nno"
+    },
+    {
+      "pubid": "25503376",
+      "gold": "yes",
+      "pred": "yes",
+      "generation": "### Reasoning\nUpper airway surgery may lower serum TC and LP(a) levels in OSA patients, especially in patients with isolated hypercholesterolemia or hypertriglyceridemia. This effect may be mediated by the improvement of OSA.\n\n### Final answer\nyes"
+    },
+    {
+      "pubid": "12172698",
+      "gold": "yes",
+      "pred": "no",
+      "generation": "### Reasoning\nOur results support the hypothesis that lowered beta E plasma levels are associated with anxiety and craving during alcohol withdrawal. However, the observed correlations do not allow for concluding that anxiety and craving are caused by beta E deficiency. Rather, the data suggest that beta E deficiency may be a consequence of anxiety and craving. The results of the present study do not support the concept of a beta E deficiency syndrome in alcoholism.\n\n### Final answer\nno"
+    },
+    {
+      "pubid": "19351635",
+      "gold": "maybe",
+      "pred": "no",
+      "generation": "### Reasoning\nOlder patients with stroke or transient ischaemic attack are not receiving the same standard of investigation and management as younger patients. This may be due to a lack of targeted guidelines for this patient group.\n\n### Final answer\nno"
+    },
+    {
+      "pubid": "24318956",
+      "gold": "yes",
+      "pred": "yes",
+      "generation": "### Reasoning\nDigoxin use is associated with a reduced risk of PCa, particularly among men who have undergone PSA screening.\n\n### Final answer\nyes"
+    },
+    {
+      "pubid": "16735905",
+      "gold": "maybe",
+      "pred": "yes",
+      "generation": "### Reasoning\nThe severity of OSA is the most important predictor of patients requiring high CPAP. Other factors such as BMI, ESS, and MSLT may help to identify patients who will require high CPAP.\n\n### Final answer\nyes"
+    },
+    {
+      "pubid": "24013712",
+      "gold": "yes",
+      "pred": "yes",
+      "generation": "### Reasoning\nPreoperative platelet count is a prognostic factor in patients with ESCC. Low platelet count is a favorable prognostic factor in patients with negative nodes, whereas high platelet count is a favorable prognostic factor in patients with positive nodes.\n\n### Final answer\nyes"
+    },
+    {
+      "pubid": "21420186",
+      "gold": "yes",
+      "pred": "no",
+      "generation": "### Reasoning\nThe results of the study suggest that ADMA levels in young adults born preterm at extremely low birth weight do not predict an early endothelial dysfunction.\n\n### Final answer\nno"
+    },
+    {
+      "pubid": "22302761",
+      "gold": "yes",
+      "pred": "yes",
+      "generation": "### Reasoning\nFractional lasers enhance transdermal absorption of lidocaine. This effect can be manipulated by altering laser settings.\n\n### Final answer\nyes"
+    },
+    {
+      "pubid": "25725704",
+      "gold": "yes",
+      "pred": "yes",
+      "generation": "### Reasoning\nThe findings of this study suggest that clinical supervision is perceived to be effective by allied health professionals. The results also suggest that the length and frequency of supervision sessions, the total period supervision had been received, and three individual variables, namely 'receiving clinical supervision', 'having some choice in the allocation of clinical supervisor' and 'having a completed clinical supervision agreement', were all significantly associated with higher total MCSS-26 scores.\n\n### Final answer\nyes"
+    },
+    {
+      "pubid": "24516646",
+      "gold": "yes",
+      "pred": "yes",
+      "generation": "### Reasoning\nThe results obtained in this study show that the ISAC 112 technique is a reproducible technique, but it has some limitations. We recommend to use it as a screening technique, and to confirm the results with the specific IgE determination to the whole extract.\n\n### Final answer\nyes"
+    },
+    {
+      "pubid": "28247485",
+      "gold": "yes",
+      "pred": "yes",
+      "generation": "### Reasoning\nThe first ACR is a useful prognostic factor for adverse maternal and neonatal outcomes in women with suspected preeclampsia. It is an independent predictor of adverse outcomes, and its prognostic value is comparable with other established prognostic factors.\n\n### Final answer\nyes"
+    },
+    {
+      "pubid": "22902073",
+      "gold": "yes",
+      "pred": "yes",
+      "generation": "### Reasoning\nKnowledge of US-EFW is an independent risk factor for CD. Future studies should investigate whether interventions aimed at modifying US-EFW can reduce CD rates.\n\n### Final answer\nyes"
+    },
+    {
+      "pubid": "26471488",
+      "gold": "no",
+      "pred": "no",
+      "generation": "### Reasoning\nIn this large, single-institution study, mammographic density was not found to be associated with the initial re-excision rate after BCS. The re-excision rate was higher in patients with DCIS and lower in patients who underwent resection of additional margins.\n\n### Final answer\nno"
+    },
+    {
+      "pubid": "22668712",
+      "gold": "no",
+      "pred": "no",
+      "generation": "### Reasoning\nThe results of this study suggest that ultrasound is not a suitable method for the diagnosis of internal derangements of the temporomandibular joint.\n\n### Final answer\nno"
+    },
+    {
+      "pubid": "23347337",
+      "gold": "yes",
+      "pred": "yes",
+      "generation": "### Reasoning\nIntensive chemotherapy can be safely administered to rural patients by rural general practitioners with comparable dose intensities and serious adverse events profile as urban patients.\n\n### Final answer\nyes"
+    },
+    {
+      "pubid": "24622801",
+      "gold": "yes",
+      "pred": "yes",
+      "generation": "### Reasoning\nA fast-resorbable hydrogel is able to deliver antibacterial compounds in vitro. Antibacterial and antibiofilm activity of DAC hydrogel in combination with various antibacterials was shown in vitro. Press-fit insertion of coated implants is possible. Further in vivo investigations are necessary to evaluate the clinical potential of the coating.\n\n### Final answer\nyes"
+    },
+    {
+      "pubid": "22491528",
+      "gold": "maybe",
+      "pred": "no",
+      "generation": "### Reasoning\nThe results suggest that composite measures based on process indicators are not equally valid for colon and rectal cancer. For rectal cancer, only composite measures that include the quality of preoperative radiotherapy are associated with short-term outcome. For colon and rectal cancer, process composite measures are more strongly associated with hospital morbidity and mortality rates than with patient morbidity rates.\n\n### Final answer\nno"
+    },
+    {
+      "pubid": "18568239",
+      "gold": "yes",
+      "pred": "yes",
+      "generation": "### Reasoning\nThe results of TURP performed by a urologist with vast experience are comparable to those achieved by a urologist with less experience.\n\n### Final answer\nyes"
+    },
+    {
+      "pubid": "22075911",
+      "gold": "yes",
+      "pred": "yes",
+      "generation": "### Reasoning\nThe study has demonstrated that there are differences in the dental health of recruits to the three Services. The results suggest that the lower level of dental fitness of Army personnel reported in the literature is not simply a reflection of the dental health of personnel at the time they leave the Services.\n\n### Final answer\nyes"
+    },
+    {
+      "pubid": "10401824",
+      "gold": "yes",
+      "pred": "yes",
+      "generation": "### Reasoning\nLaparoscopic reoperation for failed antireflux surgery is feasible. The results are comparable with those of open reoperations. A prospective study is required to confirm these results.\n\n### Final answer\nyes"
+    },
+    {
+      "pubid": "21726930",
+      "gold": "yes",
+      "pred": "yes",
+      "generation": "### Reasoning\nThe results of this study suggest that VEGF and TGF-\u03b21 may play a role in the development of endometrial polyps. The expression of VEGF and TGF-\u03b21 is related to the steroid receptors.\n\n### Final answer\nyes"
+    },
+    {
+      "pubid": "15050326",
+      "gold": "yes",
+      "pred": "yes",
+      "generation": "### Reasoning\nWomen treated with RT for Hodgkin's disease who received RT around the time of pregnancy have an increased risk of breast cancer. Clinicians should be aware of this increased risk and recommend close follow-up of these patients.\n\n### Final answer\nyes"
+    },
+    {
+      "pubid": "23412195",
+      "gold": "yes",
+      "pred": "yes",
+      "generation": "### Reasoning\nThe available evidence suggests that operative treatment is more effective than nonoperative treatment for DMCF regarding the rate of nonunion, malunion, overall complications and patient dissatisfaction with appearance. However, more high-quality RCTs are needed to confirm the results.\n\n### Final answer\nyes"
+    },
+    {
+      "pubid": "23359100",
+      "gold": "yes",
+      "pred": "yes",
+      "generation": "### Reasoning\nEtoricoxib 90 mg for seven days is an effective and safe treatment for the prevention of heterotopic ossification after primary total hip arthroplasty.\n\n### Final answer\nyes"
+    },
+    {
+      "pubid": "15943725",
+      "gold": "yes",
+      "pred": "yes",
+      "generation": "### Reasoning\nSerum pancreatic lipase is a more accurate initial test than serum amylase for the diagnosis of acute pancreatitis. However, serum amylase remains useful as a confirmatory test.\n\n### Final answer\nyes"
+    },
+    {
+      "pubid": "9722752",
+      "gold": "yes",
+      "pred": "yes",
+      "generation": "### Reasoning\nThe results of this modification of the percutaneous needle suspension are comparable with those previously published. The main advantages are a more stable fixation of the suture and a shorter operative time. The main disadvantages are the risk of infection and the need for further surgery in case of a granuloma formation.\n\n### Final answer\nyes"
+    },
+    {
+      "pubid": "23870157",
+      "gold": "yes",
+      "pred": "yes",
+      "generation": "### Reasoning\nIn this low- to medium-risk population, precursor events were associated with a composite endpoint of MACE. Future studies should determine whether a strategy aimed at reducing precursor events will impact on postoperative outcomes.\n\n### Final answer\nyes"
+    },
+    {
+      "pubid": "24995509",
+      "gold": "maybe",
+      "pred": "no",
+      "generation": "### Reasoning\nOur results suggest that HIF1A polymorphisms rs11549465 and rs11549467 are not associated with AMD. However, rs1061170 (CFH) is associated with AMD.\n\n### Final answer\nno"
+    },
+    {
+      "pubid": "24270957",
+      "gold": "yes",
+      "pred": "yes",
+      "generation": "### Reasoning\nCombined treatment with hyperbaric oxygen and GH is more effective than either treatment alone in the healing of ischemic and non-ischemic colonic anastomoses.\n\n### Final answer\nyes"
+    },
+    {
+      "pubid": "23848044",
+      "gold": "yes",
+      "pred": "yes",
+      "generation": "### Reasoning\nOxybutynin causes QT interval prolongation, which may increase the risk of cardiac arrhythmia in children. Therefore, it is necessary to monitor the QT interval in children receiving oxybutynin.\n\n### Final answer\nyes"
+    },
+    {
+      "pubid": "9920954",
+      "gold": "yes",
+      "pred": "no",
+      "generation": "### Reasoning\nTop-ranked hospitals had lower 30-day mortality rates and higher rates of use of aspirin and beta-blockers than other hospitals, but not of reperfusion therapy. After adjustment for patient and hospital factors, including the use of aspirin and beta-blockers, the survival advantage associated with admission to top-ranked hospitals was no longer statistically significant.\n\n### Final answer\nno"
+    },
+    {
+      "pubid": "23379759",
+      "gold": "yes",
+      "pred": "yes",
+      "generation": "### Reasoning\nThe results of this study suggest that early second-look tympanoplasty is safe and effective in the management of postoperative ear.\n\n### Final answer\nyes"
+    },
+    {
+      "pubid": "24739448",
+      "gold": "no",
+      "pred": "no",
+      "generation": "### Reasoning\nThe FDA suicidality warning did not significantly alter the trend of AED prescription claims among members with epilepsy and/or psychiatric disorder.\n\n### Final answer\nno"
+    },
+    {
+      "pubid": "25669733",
+      "gold": "yes",
+      "pred": "yes",
+      "generation": "### Reasoning\nUD and UDR are significant predictors of reflux resolution after endoscopic injection. A larger prospective study is required to confirm the findings.\n\n### Final answer\nyes"
+    },
+    {
+      "pubid": "20577124",
+      "gold": "yes",
+      "pred": "yes",
+      "generation": "### Reasoning\nLeptin is involved in phagocytic NADPH oxidase overactivity, which may contribute to the development of cardiovascular complications in obesity.\n\n### Final answer\nyes"
+    },
+    {
+      "pubid": "11138995",
+      "gold": "no",
+      "pred": "maybe",
+      "generation": "### Reasoning\nAlexithymia is not a risk factor for unexplained physical symptoms. However, in patients with both unexplained symptoms and a mental disorder, alexithymia may be a risk factor for denying a connection between emotional problems and physical symptoms.\n\n### Final answer\nmaybe"
+    },
+    {
+      "pubid": "12121321",
+      "gold": "yes",
+      "pred": "yes",
+      "generation": "### Reasoning\nMossy fibers release GABA, and this inhibitory neurotransmitter modulates CA3 pyramidal neurons. GABAergic mossy fiber-CA3 synapses are likely to be important in epileptogenesis and seizure generation.\n\n### Final answer\nyes"
+    },
+    {
+      "pubid": "17342562",
+      "gold": "no",
+      "pred": "no",
+      "generation": "### Reasoning\nBile duct sludge is not a significant risk factor for recurrent CBD stones after endoscopic clearance. The clinical significance of bile duct sludge remains obscure and further studies are required.\n\n### Final answer\nno"
+    },
+    {
+      "pubid": "22011946",
+      "gold": "no",
+      "pred": "no",
+      "generation": "### Reasoning\nIn a publicly insured population, participation in a MSWM program did not predict weight loss outcomes after LAGB. However, the program may have a positive effect on physical activity postoperatively.\n\n### Final answer\nno"
+    },
+    {
+      "pubid": "23517744",
+      "gold": "yes",
+      "pred": "no",
+      "generation": "### Reasoning\nThe solitary kidney is not more resistant to warm ischemia compared to a paired kidney. The main difference is the time course of renal failure and recovery.\n\n### Final answer\nno"
+    },
+    {
+      "pubid": "22382608",
+      "gold": "no",
+      "pred": "yes",
+      "generation": "### Reasoning\nDaTSCAN is a useful and reliable method to distinguish between ET and PD. The technique is also useful to follow the clinical evolution of ET patients, and to predict the possible progression to PD.\n\n### Final answer\nyes"
+    },
+    {
+      "pubid": "25810292",
+      "gold": "yes",
+      "pred": "yes",
+      "generation": "### Reasoning\nMinimally invasive neochordal repair is a safe and effective approach to mitral valve repair, with a low recurrence rate and a short learning curve. Neochordal repair is applicable in a fast-track setting, and the figure-of-eight suture without pledgets is a stable technique for neochord implantation.\n\n### Final answer\nyes"
+    },
+    {
+      "pubid": "21845457",
+      "gold": "yes",
+      "pred": "yes",
+      "generation": "### Reasoning\nThe study findings suggest that there is a difference in outcomes for severely injured trauma patients based on the level of trauma center providing treatment. Further research is required to determine whether this is due to inherent differences in the quality of trauma care provided at different levels of trauma center or whether it is a result of differences in the patient populations treated.\n\n### Final answer\nyes"
+    },
+    {
+      "pubid": "19103915",
+      "gold": "maybe",
+      "pred": "yes",
+      "generation": "### Reasoning\nThe findings suggest that HSKs have the potential to be acceptable among MSM, although there are issues that need to be addressed before they are introduced into routine clinical practice.\n\n### Final answer\nyes"
+    },
+    {
+      "pubid": "17062234",
+      "gold": "no",
+      "pred": "no",
+      "generation": "### Reasoning\nEndoaortic balloon occlusion is not a safe alternative to conventional cross-clamping of the ascending aorta in patients with significant aortic calcification.\n\n### Final answer\nno"
+    },
+    {
+      "pubid": "26126304",
+      "gold": "no",
+      "pred": "no",
+      "generation": "### Reasoning\nIn poor responders, pretreatment with OCP/ML protocol results in higher ongoing pregnancy rates as compared to E2 + antag/ML protocol.\n\n### Final answer\nno"
+    },
+    {
+      "pubid": "19578820",
+      "gold": "maybe",
+      "pred": "yes",
+      "generation": "### Reasoning\nMany patients receiving MMT are not documented as being opioid dependent or receiving MMT in their medical records. This lack of documentation may place patients at risk for medication-methadone interactions.\n\n### Final answer\nyes"
+    },
+    {
+      "pubid": "21228436",
+      "gold": "yes",
+      "pred": "yes",
+      "generation": "### Reasoning\nA patient safety curriculum that teaches medical students to investigate medication errors using a systems analysis approach can change medical students' attitudes towards patient safety.\n\n### Final answer\nyes"
+    },
+    {
+      "pubid": "11977907",
+      "gold": "yes",
+      "pred": "no",
+      "generation": "### Reasoning\nA significant side-to-side difference in systolic blood pressure is a common finding in SSS. However, the severity of steal seems to be reflected more accurately by the vertebral artery Doppler waveform than by the blood pressure difference.\n\n### Final answer\nno"
+    },
+    {
+      "pubid": "18693227",
+      "gold": "yes",
+      "pred": "yes",
+      "generation": "### Reasoning\nA geriatric oncology consultation may modify the initial treatment plan in one third of cases. The main factors associated with a modification of the treatment plan were nutritional status and the absence of depressive symptoms.\n\n### Final answer\nyes"
+    },
+    {
+      "pubid": "27131771",
+      "gold": "yes",
+      "pred": "no",
+      "generation": "### Reasoning\nThe LAA occlusion device may cause slight changes in ECG parameters. However, there was no significant influence on the echocardiography parameters in patients with AF.\n\n### Final answer\nno"
+    },
+    {
+      "pubid": "8375607",
+      "gold": "yes",
+      "pred": "yes",
+      "generation": "### Reasoning\nThe results of this study suggest that breast-feeding has a protective effect against illness in children with a family history of atopy.\n\n### Final answer\nyes"
+    },
+    {
+      "pubid": "11955750",
+      "gold": "no",
+      "pred": "no",
+      "generation": "### Reasoning\nThe results of this study are comparable to those of other series. The literature review shows that there is no consensus concerning the optimal apical dose. The results of this study do not justify a change from the commonly used apical dose of 100 Gy.\n\n### Final answer\nno"
+    },
+    {
+      "pubid": "27040842",
+      "gold": "no",
+      "pred": "no",
+      "generation": "### Reasoning\nSeptoplasty does not change the dimensions of the middle turbinate. However, it may reduce the degree of compensatory hypertrophy of the middle turbinate in relation to the angle of the septum.\n\n### Final answer\nno"
+    },
+    {
+      "pubid": "15708048",
+      "gold": "yes",
+      "pred": "yes",
+      "generation": "### Reasoning\nPatients with a history of benign prostate biopsy have a lower risk of biochemical failure after radical perineal prostatectomy. This group may benefit from a more liberal threshold for neoadjuvant hormonal therapy or active surveillance.\n\n### Final answer\nyes"
+    },
+    {
+      "pubid": "11438275",
+      "gold": "no",
+      "pred": "no",
+      "generation": "### Reasoning\nThe data do not support the view that the Trendelenberg position is protective against venous air embolism. The incidence of venous air embolism during liver surgery is probably more dependent on the rate and volume of blood loss than on the position of the patient.\n\n### Final answer\nno"
+    },
+    {
+      "pubid": "22513023",
+      "gold": "no",
+      "pred": "no",
+      "generation": "### Reasoning\nThere is no evidence to support the view that Indigenous Australians age prematurely compared with other Australians. The basis for the 50 years and over age threshold for Indigenous Australians in aged care policy needs to be reconsidered.\n\n### Final answer\nno"
+    },
+    {
+      "pubid": "8165771",
+      "gold": "yes",
+      "pred": "yes",
+      "generation": "### Reasoning\nUltrasound examination is a useful and easily applicable method in the staging of penile carcinoma. It is especially helpful in demonstrating invasion into the corpus cavernosum and in measuring the maximum tumor thickness.\n\n### Final answer\nyes"
+    },
+    {
+      "pubid": "23677366",
+      "gold": "no",
+      "pred": "no",
+      "generation": "### Reasoning\nOblique views do not add value in the diagnosis of spondylolysis in adolescents. Omission of oblique views would result in a modest reduction in cost and radiation exposure without sacrificing diagnostic accuracy.\n\n### Final answer\nno"
+    },
+    {
+      "pubid": "19237087",
+      "gold": "no",
+      "pred": "no",
+      "generation": "### Reasoning\nThe data suggest that the number of colorectal cancers that develop from an adenoma that was not detected at a previous endoscopy is low. The impact of this group of cancers on the overall cancer incidence is probably low.\n\n### Final answer\nno"
+    },
+    {
+      "pubid": "10456814",
+      "gold": "no",
+      "pred": "yes",
+      "generation": "### Reasoning\nDesflurane added to control SAP during incision increases LV afterload without changes in LV systolic function.\n\n### Final answer\nyes"
+    },
+    {
+      "pubid": "8921484",
+      "gold": "no",
+      "pred": "no",
+      "generation": "### Reasoning\nDifferential misclassification of gestational age is unlikely to explain the observed difference in birthweights for Aborigines and whites.\n\n### Final answer\nno"
+    }
+  ]
+}

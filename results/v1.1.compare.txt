@@ -1,0 +1,10 @@
+                           acc  macroF1  invalid
+Qwen/Qwen2.5-7B-Instru   0.518    0.473    0.000
+weights/v1.1             0.732    0.572    0.000
+
+n                 500
+only base right   43
+only other right  150
+accuracy delta    +0.214  95% CI [+0.164, +0.266]
+McNemar exact p   0.0000
+significant at 0.05
